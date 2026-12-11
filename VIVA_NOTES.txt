@@ -1,0 +1,70 @@
+VIVA / PROJECT DISCUSSION NOTES
+
+What has actually been built?
+A trained two-scale Swin/Capsule feature pipeline with SVM, RF, LightGBM and
+out-of-fold stacking, face analysis, experimental spot-density estimation,
+visual attribution and an image-upload application. Clinical grading validity
+is not established. The application distinguishes model output from evidence.
+
+Why two Swin scales?
+The same frozen hierarchical transformer receives 224x224 and 112x112 views.
+Their concatenation exposes different image sampling scales. This is an actual
+multi-scale computation; combining two architecture names alone is not enough.
+The experiment has not demonstrated that this choice improves accuracy.
+
+What is a capsule?
+A vector representation whose length/direction encode activation/properties.
+Primary capsules vote for output capsules through learned matrices. Three
+routing iterations update coupling coefficients from vote agreement. The
+implementation has 128 primary and 8 output capsules, each 16-dimensional.
+The final vector has 128 dimensions. Capsules use source-label supervision.
+
+How are features fused?
+Two 768-dimensional Swin vectors give 1536 dimensions. The 128-dimensional
+capsule vector is concatenated after L2 normalization: 1664 total features.
+No unsupported claim of learned attention fusion is made.
+
+How was leakage controlled?
+Source variants, exact images and conservative perceptual candidates share a
+split. Capsule representation groups are disjoint from stacking groups. The
+meta-classifier receives only out-of-fold base predictions. Standardization
+is learned separately inside each SVM fold. Held-out groups fit no stage.
+Patient-level independence remains unknown because patient IDs are absent.
+
+Why three classifiers and a meta-classifier?
+SVM models nonlinear boundaries, RF aggregates bagged decision trees, and
+LightGBM boosts trees. Logistic regression learns a combination of their
+out-of-fold probabilities. This is an experiment, not proof that stacking
+must outperform one classifier. Actual results must justify it.
+
+Did the hybrid beat the baseline?
+No. The observed severity accuracy was 37.7%, versus 59.0% for the earlier
+baseline run. Type accuracy was 66.7%, versus 86.7%. The training protocols
+also differ, so an architecture-only causal conclusion is not justified.
+These results motivate ablations, better annotation verification, improved
+capsule training and larger held-out data. Never claim invented high accuracy.
+
+What did not converge well?
+The type capsule's training loss remained almost flat. Its useful contribution
+is not established. This is recorded as a research limitation.
+
+What does the explanation show?
+Occlusion measures changes in the full stacked model's score after blocks are
+obscured. The density map comes from a separate supervised network. Neither is
+a clinical lesion mask or proof that a prediction is medically correct.
+
+Why no automatic GAGS score?
+The data has no verified regional lesion grades or chest/upper-back information.
+Whole-image IGA folder labels cannot be converted to GAGS by renaming classes.
+Computing a clinical score from unsupported inputs would be scientifically wrong.
+
+Why is ESRGAN optional?
+A generator may synthesize small details. The implemented Real-ESRGAN-family
+model is displayed as a comparison. Classification stays on the original image
+until an enhancement ablation on fixed splits supports a change.
+
+What would be done next in the remaining week?
+Obtain faculty approval of the supported task scope; review annotation meanings;
+run branch/fusion ablations on validation data; preserve the exposed test set
+as exploratory evidence; acquire an independent final test set where possible;
+complete free-host memory/inference checks; rehearse the demo and limitations.

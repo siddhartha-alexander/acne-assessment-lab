@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+models/swin_t.pth
+models/bisenet_face.onnx
+models/face_landmarker.task
+models/realesrgan_x4plus.pth
+*.partial
+.env
+
+results/*_test.png
+results/end_to_end_smoke.json
+results/landmark_full_face_test.png

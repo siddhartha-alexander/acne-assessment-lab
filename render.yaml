@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: acne-assessment-lab
+    runtime: docker
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: OMP_NUM_THREADS
+        value: '2'

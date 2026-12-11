@@ -1,0 +1,8 @@
+{
+  "bisenet": {
+    "source": "https://github.com/yakhyo/face-parsing/releases/download/weights/resnet18_v2.onnx",
+    "sha256": "e2be78c67f667d59d2ab4a21071b00954824c4c3b329dd92593afd319dd70a16",
+    "scope": "19 CelebAMask-HQ face parts; not acne lesions",
+    "code_license": "MIT; model training dataset non-commercial research terms"
+  }
+}
