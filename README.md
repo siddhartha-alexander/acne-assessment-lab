@@ -1,5 +1,7 @@
 # Acne Assessment Lab
 
+Public application: https://acne-assessment-lab.streamlit.app/
+
 An ECE final-year research prototype for acne image analysis using multi-scale
 Swin Transformer features, a dynamic-routing Capsule Network and ensemble stacking.
 
@@ -53,7 +55,7 @@ All measured results and later validation comparisons are retained in the report
 
 `streamlit_app.py` is the free Streamlit Community Cloud entry point. Deployment
 requires this repository to be accessible to the owner's Community Cloud account.
-Cloud memory use and live inference must be verified before sharing a public URL.
+The free Linux cloud build, default inference, enhancement, attribution, JSON export, experiment navigation and manual worksheet were verified on 11 December 2026. One default synthetic-image smoke test took 1.85 seconds after model loading; both optional features took 14.87 seconds. These are functional tests, not clinical accuracy evidence. Free hosting may sleep and cold starts take longer.
 The custom FastAPI service also has a Dockerfile and optional Render configuration.
 No paid service is authorized by this repository.
 
@@ -72,3 +74,8 @@ https://github.com/xpwu95/LDL. Pretrained components are from torchvision,
 Google MediaPipe, Yakhyo's BiSeNet face-parsing implementation and Xinntao's
 Real-ESRGAN/BasicSR work. Preserve the upstream academic/non-commercial usage
 terms and attribution. This is not a clinically validated diagnostic application.
+
+
+The submission ZIP contains the full local source, trained checkpoints, split manifests, proofs and both experiment runs. It excludes source photographs and externally downloaded pretrained weights; fetch_pretrained.py downloads the latter with SHA-256 checks.
+
+The separate manual GAGS worksheet requires all six observed region grades. It does not infer clinical grades from image predictions.

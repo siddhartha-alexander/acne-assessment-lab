@@ -6,7 +6,7 @@ sys.path.insert(0,str(ROOT/'src'))
 local=ROOT.parents[1]/'work/ml_vendor'
 if local.exists():sys.path.insert(0,str(local))
 import streamlit as st
-from PIL import Image,ImageOps
+from PIL import Image,ImageOps,UnidentifiedImageError
 st.set_page_config(page_title='Acne Assessment Lab',page_icon='🔬',layout='wide')
 st.markdown('''<style>.stApp{background:#f4f6f8}h1,h2,h3{color:#203c58}div.stButton>button[kind="primary"]{background:#285b87;border-color:#285b87}.block-container{max-width:1150px;padding-top:2rem}footer{visibility:hidden}</style>''',unsafe_allow_html=True)
 st.title('Acne Assessment Lab')
@@ -20,18 +20,20 @@ def engine():
  return Pipeline()
 @st.cache_resource
 def analysis_lock():return threading.Lock()
+def clear_analysis():st.session_state.pop('analysis_result',None)
 if page=='Image analysis':
  st.subheader('Assess a facial image')
  st.info('Academic use only. Source-dataset labels are not clinically validated grades.')
  left,right=st.columns([1.1,1])
  with left:
-  upload=st.file_uploader('Input photograph',type=['jpg','jpeg','png'],max_upload_size=10)
+  upload=st.file_uploader('Input photograph',type=['jpg','jpeg','png'],max_upload_size=10,on_change=clear_analysis)
   st.caption('Images are processed in memory; this application does not save uploads.')
  with right:
   explain=st.checkbox('Include occlusion attribution',value=False,help='Explains changes in the complete hybrid classifier; takes longer on a CPU.')
   enhance=st.checkbox('Compare Real-ESRGAN enhancement',value=False,help='Experimental preview; predictions use the original image.')
   run=st.button('Run analysis',type='primary',disabled=upload is None)
  if run:
+  clear_analysis()
   try:
    with Image.open(io.BytesIO(upload.getvalue())) as raw:
     if raw.width*raw.height>20000000:raise ValueError('Choose an image below 20 megapixels.')
@@ -43,6 +45,7 @@ if page=='Image analysis':
      with st.spinner('Running the hybrid pipeline. The first request also loads the models.'):
       st.session_state['analysis_result']=engine().analyze(im,enhance,explain)
     finally:lock.release()
+  except UnidentifiedImageError:st.error('This file is not a readable image. Upload a valid JPG or PNG photograph.')
   except Exception as exc:st.error('Analysis failed: '+str(exc))
  if 'analysis_result' in st.session_state:
   r=st.session_state['analysis_result'];a,b,c=st.columns(3)
@@ -70,6 +73,7 @@ elif page=='Method & pipeline':
  st.info('Clinical scoring and four individual lesion classes remain unsupported by the supplied annotations. No scores or labels are fabricated.')
 elif page=='Experiments':
  st.subheader('Recorded experiments')
+ st.caption('Exploratory test results: these test sets were previously examined. Deployed v1 models were selected using validation macro F1; both experiment runs are retained in the project files.')
  for task in ['severity','type']:
   m=json.loads((ROOT/'results'/f'{task}_hybrid_metrics.json').read_text());st.markdown('### '+task.capitalize());a,b,c=st.columns(3);a.metric('Test accuracy',f"{m['test']['accuracy']:.1%}");b.metric('Macro F1',f"{m['test']['macro_f1']:.3f}");c.metric('Test images',len(m['test']['predictions']));st.dataframe([{**{'source_label':name},**dict(zip(m['classes'],values))} for name,values in zip(m['classes'],m['test']['confusion_matrix'])],hide_index=True)
  st.warning('The hybrid did not improve the earlier baseline in these runs. The type capsule loss was nearly constant. Small evaluation sets and unverified clinical label provenance limit conclusions.')

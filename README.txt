@@ -121,7 +121,7 @@ RRDB upscaling; integrated inference; invalid-file HTTP rejection; optional
 ESRGAN HTTP workflow; browser upload, attribution view and JSON download;
 Streamlit startup and experiment navigation; metric recomputation; OOF/group
 separation; dataset reconstruction with hashes. Remaining: Linux cloud build,
-live cloud inference, public URL verification, patient/clinical label validation.
+patient/clinical label validation. Live cloud functionality was verified on 11 December 2026.
 
 DATA AND CLINICAL LIMITS
 Supplied type labels are image-level comedonica/conglobata/papulopustulosa, not
@@ -146,3 +146,13 @@ taschenbier/acne-severity-classification (v3).
 Preserve upstream attribution and academic/non-commercial model/data terms.
 The original ACNE04 source specifies academic use. A Roboflow CC BY label does
 not independently establish upstream rights. No general clinical-use claim is made.
+
+PUBLIC DEPLOYMENT
+https://acne-assessment-lab.streamlit.app/
+Free Streamlit Community Cloud, Python 3.12 CPU. Verified default inference, optional enhancement and attribution, JSON export, experiment/method/data pages, missing-grade rejection and manual GAGS score 44. Synthetic-image smoke timings: default 1.85 seconds after loading, optional features 14.87 seconds. First requests download verified pretrained weights and can take longer. Free instances may sleep. These functional checks do not validate diagnosis or clinical accuracy.
+
+MANUAL WORKSHEET
+All six region grades must be explicitly observed. Missing observations are rejected. No image prediction is converted to GAGS. Source: Kaya et al., Turk J Med Sci 2022;52:477-483, p478, DOI 10.3906/sag-2011-304. Faculty protocol approval is pending.
+
+MODEL SELECTION
+Both tasks retain v1 by validation macro F1. The normalized-head v2 run did not improve validation. Both experiments are retained. Previously viewed test results are exploratory.
