@@ -1,4 +1,5 @@
 libglib2.0-0
 libgl1
+libegl1
 libgomp1
 libportaudio2
