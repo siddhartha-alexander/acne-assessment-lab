@@ -1,0 +1,643 @@
+{
+  "valid": {
+    "accuracy": 0.6923076923076923,
+    "macro_f1": 0.6691086691086691,
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.8333333333333334,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7692307692307693,
+        "support": 7.0
+      },
+      "1": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "2": {
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5714285714285714,
+        "support": 3.0
+      },
+      "accuracy": 0.6923076923076923,
+      "macro avg": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6825396825396824,
+        "f1-score": 0.6691086691086691,
+        "support": 13.0
+      },
+      "weighted avg": {
+        "precision": 0.717948717948718,
+        "recall": 0.6923076923076923,
+        "f1-score": 0.6999154691462384,
+        "support": 13.0
+      }
+    },
+    "predictions": [
+      {
+        "file": "test/acne-comedonica/b67_jpg.rf.3d26abad4fe75da96e2f507a881e6c5b.jpg",
+        "group_id": "g_3df081180d6e6753",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/b69_jpg.rf.19d0268434bec5570b84f79685792d08.jpg",
+        "group_id": "g_9091ac7419eb71e8",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-papulopustulosa"
+      },
+      {
+        "file": "test/acne-comedonica/b70_jpg.rf.398abcd7ec65f5c673c092b17fb7cf56.jpg",
+        "group_id": "g_6313fb3ba86a5522",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/w64_JPG.rf.47c0504bd71ccdf92cbaa5c295286a26.jpg",
+        "group_id": "g_934f788725d5734a",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-papulopustulosa"
+      },
+      {
+        "file": "test/acne-comedonica/w65_JPG.rf.5dae02792a9d0045213fe47e9bfbc6e4.jpg",
+        "group_id": "g_d6db66261870bbef",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/w66_JPG.rf.e3879296b23336cb1ab72abe7011f580.jpg",
+        "group_id": "g_e921064485b55c07",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/w67_JPG.rf.84189cce4124913503fa50a67cba5613.jpg",
+        "group_id": "g_813532c851d3cb5b",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-conglobata/n66_JPG.rf.8b74de6721ccbb826ed054973c82b79f.jpg",
+        "group_id": "g_d675c722357346c5",
+        "source_label": "acne-conglobata",
+        "prediction": "acne-conglobata"
+      },
+      {
+        "file": "test/acne-conglobata/n68_JPG.rf.9b9ae98ad02b3fb2f14cbb9734dbb249.jpg",
+        "group_id": "g_043d7624d45fcfab",
+        "source_label": "acne-conglobata",
+        "prediction": "acne-conglobata"
+      },
+      {
+        "file": "test/acne-conglobata/n70_JPG.rf.16ed37a7be3e2f8312fb04da73b6ac9d.jpg",
+        "group_id": "g_97e65768a28ad92f",
+        "source_label": "acne-conglobata",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-papulopustulosa/p64_JPG.rf.bdf85ef3575588f3d558e95aec275fee.jpg",
+        "group_id": "g_6998ecb29a59e952",
+        "source_label": "acne-papulopustulosa",
+        "prediction": "acne-papulopustulosa"
+      },
+      {
+        "file": "test/acne-papulopustulosa/p65_JPG.rf.5274273b86be1c047748e2dc752343bd.jpg",
+        "group_id": "g_1ca6daeabcdaf00e",
+        "source_label": "acne-papulopustulosa",
+        "prediction": "acne-papulopustulosa"
+      },
+      {
+        "file": "test/acne-papulopustulosa/p67_JPG.rf.be9bc60157ea8df5c4290ab6bd8a4340.jpg",
+        "group_id": "g_c1a7834775a510a6",
+        "source_label": "acne-papulopustulosa",
+        "prediction": "acne-conglobata"
+      }
+    ],
+    "base_models": {
+      "svm": {
+        "accuracy": 0.7692307692307693,
+        "macro_f1": 0.707843137254902,
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1-score": 0.8235294117647058,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.5,
+            "support": 3.0
+          },
+          "2": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+          },
+          "accuracy": 0.7692307692307693,
+          "macro avg": {
+            "precision": 0.9,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.707843137254902,
+            "support": 13.0
+          },
+          "weighted avg": {
+            "precision": 0.8384615384615384,
+            "recall": 0.7692307692307693,
+            "f1-score": 0.7434389140271492,
+            "support": 13.0
+          }
+        }
+      },
+      "random_forest": {
+        "accuracy": 0.7692307692307693,
+        "macro_f1": 0.707843137254902,
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1-score": 0.8235294117647058,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.5,
+            "support": 3.0
+          },
+          "2": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+          },
+          "accuracy": 0.7692307692307693,
+          "macro avg": {
+            "precision": 0.9,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.707843137254902,
+            "support": 13.0
+          },
+          "weighted avg": {
+            "precision": 0.8384615384615384,
+            "recall": 0.7692307692307693,
+            "f1-score": 0.7434389140271492,
+            "support": 13.0
+          }
+        }
+      },
+      "lightgbm": {
+        "accuracy": 0.7692307692307693,
+        "macro_f1": 0.7730769230769231,
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 0.8333333333333334,
+            "recall": 0.7142857142857143,
+            "f1-score": 0.7692307692307693,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+          },
+          "2": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+          },
+          "accuracy": 0.7692307692307693,
+          "macro avg": {
+            "precision": 0.8111111111111112,
+            "recall": 0.7936507936507936,
+            "f1-score": 0.7730769230769231,
+            "support": 13.0
+          },
+          "weighted avg": {
+            "precision": 0.8179487179487179,
+            "recall": 0.7692307692307693,
+            "f1-score": 0.7718934911242604,
+            "support": 13.0
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.5731481481481482,
+    "confusion_matrix": [
+      [
+        7,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1-score": 0.875,
+        "support": 7.0
+      },
+      "1": {
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1-score": 0.4444444444444444,
+        "support": 4.0
+      },
+      "2": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1-score": 0.4,
+        "support": 4.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.725925925925926,
+        "recall": 0.5833333333333334,
+        "f1-score": 0.5731481481481482,
+        "support": 15.0
+      },
+      "weighted avg": {
+        "precision": 0.7362962962962963,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6335185185185186,
+        "support": 15.0
+      }
+    },
+    "predictions": [
+      {
+        "file": "test/acne-comedonica/b64_jpg.rf.c53755c574dd5a5ef4b64c738f1c9863.jpg",
+        "group_id": "g_b7adfd74b7d2a76a",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/b65_jpg.rf.3d2f99167273786b025529e0bc4759f7.jpg",
+        "group_id": "g_7f5c11cd11faa078",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/b66_jpg.rf.0ffe07e5210e537556f980fcec83ccfe.jpg",
+        "group_id": "g_43443d507884d1bf",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/b68_jpg.rf.5695b6307774154da24f77f1a5e2f66a.jpg",
+        "group_id": "g_654fa1c34d493bf0",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/w68_JPG.rf.268c65d8480a80020cee6fd9bfe93816.jpg",
+        "group_id": "g_cb91af80c6d77f2d",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/w69_JPG.rf.5b2895e3bb6ff736fe6646f90755da15.jpg",
+        "group_id": "g_e164d0b5f0fb2e40",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-comedonica/w70_JPG.rf.64eb542acef3ac75a29225ef700df21c.jpg",
+        "group_id": "g_e43f37d5704c7a67",
+        "source_label": "acne-comedonica",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-conglobata/n65_JPG.rf.250ec0130e2ee89863151db562105def.jpg",
+        "group_id": "g_a28af2b58ecba04b",
+        "source_label": "acne-conglobata",
+        "prediction": "acne-conglobata"
+      },
+      {
+        "file": "test/acne-conglobata/n67_JPG.rf.465c8e2117466304a1340895b4f91d6e.jpg",
+        "group_id": "g_7e3412795bfcff6e",
+        "source_label": "acne-conglobata",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-conglobata/n69_JPG.rf.a1542dfe18d14084ed104318a546d674.jpg",
+        "group_id": "g_b883e302c961b66c",
+        "source_label": "acne-conglobata",
+        "prediction": "acne-conglobata"
+      },
+      {
+        "file": "test/acne-conglobata/n71_JPG.rf.3a23f3b4bb8d4af151c7daf251a31dd9.jpg",
+        "group_id": "g_1124d937bd2108df",
+        "source_label": "acne-conglobata",
+        "prediction": "acne-comedonica"
+      },
+      {
+        "file": "test/acne-papulopustulosa/p66_JPG.rf.ef62b4900b14cde5d8e702958784344c.jpg",
+        "group_id": "g_a68929f6c1ddc4f6",
+        "source_label": "acne-papulopustulosa",
+        "prediction": "acne-conglobata"
+      },
+      {
+        "file": "test/acne-papulopustulosa/p68_JPG.rf.8a73ada4eab0c761bcf000265efe8fec.jpg",
+        "group_id": "g_9c9b73131f3732c6",
+        "source_label": "acne-papulopustulosa",
+        "prediction": "acne-papulopustulosa"
+      },
+      {
+        "file": "test/acne-papulopustulosa/p69_jpg.rf.5bcf4195ce08dccedb30a4752653b504.jpg",
+        "group_id": "g_8596034948186143",
+        "source_label": "acne-papulopustulosa",
+        "prediction": "acne-conglobata"
+      },
+      {
+        "file": "test/acne-papulopustulosa/p70_JPG.rf.0620641a672c53ab56d82e9097b7900a.jpg",
+        "group_id": "g_d89bc4d60bd961f4",
+        "source_label": "acne-papulopustulosa",
+        "prediction": "acne-conglobata"
+      }
+    ],
+    "base_models": {
+      "svm": {
+        "accuracy": 0.7333333333333333,
+        "macro_f1": 0.6783068783068783,
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 0.6363636363636364,
+            "recall": 1.0,
+            "f1-score": 0.7777777777777778,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1-score": 0.4,
+            "support": 4.0
+          },
+          "2": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "accuracy": 0.7333333333333333,
+          "macro avg": {
+            "precision": 0.8787878787878788,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.6783068783068783,
+            "support": 15.0
+          },
+          "weighted avg": {
+            "precision": 0.8303030303030302,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.6982010582010582,
+            "support": 15.0
+          }
+        }
+      },
+      "random_forest": {
+        "accuracy": 0.8,
+        "macro_f1": 0.7824463118580766,
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1-score": 0.8235294117647058,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 4.0
+          },
+          "2": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "accuracy": 0.8,
+          "macro avg": {
+            "precision": 0.9,
+            "recall": 0.75,
+            "f1-score": 0.7824463118580766,
+            "support": 15.0
+          },
+          "weighted avg": {
+            "precision": 0.8599999999999999,
+            "recall": 0.8,
+            "f1-score": 0.7906629318394025,
+            "support": 15.0
+          }
+        }
+      },
+      "lightgbm": {
+        "accuracy": 0.8,
+        "macro_f1": 0.7824463118580766,
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1-score": 0.8235294117647058,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 4.0
+          },
+          "2": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "accuracy": 0.8,
+          "macro avg": {
+            "precision": 0.9,
+            "recall": 0.75,
+            "f1-score": 0.7824463118580766,
+            "support": 15.0
+          },
+          "weighted avg": {
+            "precision": 0.8599999999999999,
+            "recall": 0.8,
+            "f1-score": 0.7906629318394025,
+            "support": 15.0
+          }
+        }
+      }
+    }
+  },
+  "classes": [
+    "acne-comedonica",
+    "acne-conglobata",
+    "acne-papulopustulosa"
+  ],
+  "capsule_losses": [
+    1.0996698872016295,
+    1.099069078473279,
+    1.0994012207880508,
+    1.099534038209567,
+    1.0991876412482158,
+    1.0991082678746134,
+    1.0988979052453145,
+    1.0990410051206603,
+    1.0988637713620262,
+    1.09912049509313,
+    1.0987629029002504,
+    1.0988202712831705,
+    1.0988357641401083,
+    1.0987479547514534,
+    1.0989073549743986,
+    1.0989713660121834,
+    1.098740677763946,
+    1.0989035454979779,
+    1.0987033696070205,
+    1.0987351288760665
+  ],
+  "representation_groups": 137,
+  "stacking_groups": 92,
+  "folds": 3,
+  "feature_dim": 1664,
+  "label_status": "unverified source-folder labels",
+  "architecture": "frozen two-scale Swin-T + trained routing capsule encoder; normalized concatenation; SVM/RF/LightGBM OOF logistic stacking"
+}

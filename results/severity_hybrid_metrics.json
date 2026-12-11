@@ -1,0 +1,1819 @@
+{
+  "valid": {
+    "accuracy": 0.35,
+    "macro_f1": 0.409150521609538,
+    "confusion_matrix": [
+      [
+        12,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        5,
+        6,
+        2,
+        0
+      ],
+      [
+        0,
+        35,
+        9,
+        4,
+        2
+      ],
+      [
+        0,
+        5,
+        4,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        6,
+        6,
+        13
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 16.0
+      },
+      "1": {
+        "precision": 0.10416666666666667,
+        "recall": 0.38461538461538464,
+        "f1-score": 0.16393442622950818,
+        "support": 13.0
+      },
+      "2": {
+        "precision": 0.3333333333333333,
+        "recall": 0.18,
+        "f1-score": 0.23376623376623376,
+        "support": 50.0
+      },
+      "3": {
+        "precision": 0.1875,
+        "recall": 0.21428571428571427,
+        "f1-score": 0.2,
+        "support": 14.0
+      },
+      "4": {
+        "precision": 0.7647058823529411,
+        "recall": 0.48148148148148145,
+        "f1-score": 0.5909090909090909,
+        "support": 27.0
+      },
+      "accuracy": 0.35,
+      "macro avg": {
+        "precision": 0.4779411764705882,
+        "recall": 0.402076516076516,
+        "f1-score": 0.409150521609538,
+        "support": 120.0
+      },
+      "weighted avg": {
+        "precision": 0.4774407679738561,
+        "recall": 0.35,
+        "f1-score": 0.38573575331772053,
+        "support": 120.0
+      }
+    },
+    "predictions": [
+      {
+        "file": "valid/IGA0/levle0_13_jpg.rf.05421069e08c1854e60bcd7590e8252b.jpg",
+        "group_id": "g_6b517950f5213f4d",
+        "source_label": "IGA0",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA0/normal_100_jpg.rf.a6ee6d34de226f1554b529cc675a6128.jpg",
+        "group_id": "g_a09dc449874c9f76",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_15_jpg.rf.d0a901211fc66d7358812eb74930736e.jpg",
+        "group_id": "g_e88559a3c0d3fbe2",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_21_jpg.rf.150fdf0289f0c7499989258ba7911c67.jpg",
+        "group_id": "g_40dc93e4538442c3",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_2_jpg.rf.fbc182b1b8d2e7ac603d5ae3ef129baa.jpg",
+        "group_id": "g_a411b23056f403cb",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_37_jpg.rf.b0ba3d3b7aeebfb87cb1bb1cea151440.jpg",
+        "group_id": "g_31cf5200d0836914",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_42_jpg.rf.e97892c12b2d4139caab22f77a5c036a.jpg",
+        "group_id": "g_12b74c38308ed7cb",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_47_jpg.rf.7295929f31b404dec1cd1a54d964a632.jpg",
+        "group_id": "g_548f9dcf20f42b4f",
+        "source_label": "IGA0",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA0/normal_56_jpg.rf.6b699df796f9354072890b951f3358c8.jpg",
+        "group_id": "g_ff7272feaa291d4d",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_62_jpg.rf.84cd40acc38b6be573431c4b7a9bf647.jpg",
+        "group_id": "g_35e251576cc3c1b5",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_64_jpg.rf.5b749195f06315e75f9258125c7e5602.jpg",
+        "group_id": "g_c22f91175550523f",
+        "source_label": "IGA0",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA0/normal_65_jpg.rf.812993a526fdd1a14ea8d9638bc8b5dc.jpg",
+        "group_id": "g_32702845492d25be",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_74_jpg.rf.b11dd8c3fc348ecf1c1f78d37a763bc3.jpg",
+        "group_id": "g_f410ff99d8abddfa",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_75_jpg.rf.37840d24c8c2cdc02941e3051c22e4ac.jpg",
+        "group_id": "g_d8e3adc5b58d29a7",
+        "source_label": "IGA0",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA0/normal_85_jpg.rf.75c496c96d1fedd853f459d67b796a51.jpg",
+        "group_id": "g_6513ac381fae8a30",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA0/normal_93_jpg.rf.9cdea03817bfdc04bfb32b48681a931f.jpg",
+        "group_id": "g_feecd53af89d60f2",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "valid/IGA1/levle0_118_jpg.rf.941cc2315d72183be37fd9f40d843d3a.jpg",
+        "group_id": "g_cfd1f1c8a7b8d3dd",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA1/levle0_18_jpg.rf.a82a379ea035f923c1b3284001aff148.jpg",
+        "group_id": "g_76fe589a6bab67ca",
+        "source_label": "IGA1",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA1/levle0_212_jpg.rf.07398b6f30913a06ca85488172eaba46.jpg",
+        "group_id": "g_45beafe0b3bcb3bf",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA1/levle0_289_jpg.rf.4bf1962320e5fb3b5dc0992c88383200.jpg",
+        "group_id": "g_fe8850dcd6b095a7",
+        "source_label": "IGA1",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA1/levle0_302_jpg.rf.2e9858498a21b3cf79546b52f700c9a1.jpg",
+        "group_id": "g_152a35811990eb49",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA1/levle0_365_jpg.rf.74673d601610a61e91d2515ee04841c5.jpg",
+        "group_id": "g_a2fe427e479bd930",
+        "source_label": "IGA1",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA1/levle0_456_jpg.rf.9cc8b35c615cd74931f92346c5a11189.jpg",
+        "group_id": "g_8322cacfb34d5819",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA1/levle0_466_jpg.rf.dd2865bf1f6b0fecd1892b0b51d28497.jpg",
+        "group_id": "g_1237d9d73f534ca1",
+        "source_label": "IGA1",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA1/levle0_516_jpg.rf.854db4321f7347af4c50acf0cc659507.jpg",
+        "group_id": "g_27863165ea46c265",
+        "source_label": "IGA1",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA1/levle0_74_jpg.rf.524dea2b4e7655e13550bc3fd8a882f4.jpg",
+        "group_id": "g_9e30ad4a21256c39",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA1/levle0_7_jpg.rf.dd6c793f14b52ceead33e118cbbfac53.jpg",
+        "group_id": "g_22b7994522996fec",
+        "source_label": "IGA1",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA1/levle0_8_jpg.rf.15f65d262067c89d18df9bbd5ce59bdb.jpg",
+        "group_id": "g_be2fc2781897331f",
+        "source_label": "IGA1",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA1/levle0_97_jpg.rf.e9ee86d088aff2e11fdafb1335fd284b.jpg",
+        "group_id": "g_60a63b1cebf7353a",
+        "source_label": "IGA1",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/acne_lvl1_14_png.rf.4c43040308432bd2bd4da758591c4630.jpg",
+        "group_id": "g_71813bc34bdfe203",
+        "source_label": "IGA2",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA2/acne_lvl1_16_png.rf.870e77cc400e7bcca9c73d5cbe7a26bd.jpg",
+        "group_id": "g_616779f865dc854c",
+        "source_label": "IGA2",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA2/acne_lvl1_17_png.rf.15409ed29f00805ef4b6b695ee03dafd.jpg",
+        "group_id": "g_6f6735e971bb1a11",
+        "source_label": "IGA2",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA2/acne_lvl1_20_png.rf.b0a11b1b13b703a7d46cb91ef7fd16de.jpg",
+        "group_id": "g_332641ce3290a48e",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/acne_lvl1_25_png.rf.e9d3e1b0a1de69edd928064d0c39e214.jpg",
+        "group_id": "g_86c34092d4d3b816",
+        "source_label": "IGA2",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA2/acne_lvl1_26_png.rf.24feb95a7c5e31e3da0d1e63ded1ae2b.jpg",
+        "group_id": "g_9d200c8459c9ded9",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/acne_lvl1_30_png.rf.da5f425ab2f8faf6fb1c62e3cbdc22bc.jpg",
+        "group_id": "g_518b33a268b03b16",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_100_jpg.rf.bfd961a63347e1d6a030001e921ceaaf.jpg",
+        "group_id": "g_00e1334e5d7a5a01",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_102_jpg.rf.d9adc70903146f2234dda4cdb9461203.jpg",
+        "group_id": "g_20b2c162b3df07b6",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_108_jpg.rf.094ec613970fd88892834d61585a9d42.jpg",
+        "group_id": "g_8638519c33b00133",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_110_jpg.rf.a131d57504f899bbbf97ae48f614b8d3.jpg",
+        "group_id": "g_a196cd2879ce0e42",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_116_jpg.rf.5a8fd683583b8b5c43d6ef90bd339d79.jpg",
+        "group_id": "g_f8d459f4840d0544",
+        "source_label": "IGA2",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA2/levle1_123_jpg.rf.1c3c8d894c284d69ceefb2ea9451c5f7.jpg",
+        "group_id": "g_aa60ce93c3b246cd",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_140_jpg.rf.421b73bc3a9dcea4ac9c590b08e5a198.jpg",
+        "group_id": "g_448e05aa24b406ee",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_143_jpg.rf.0d51a3fb9e970e5716ff8264cbfba377.jpg",
+        "group_id": "g_ad2d3c3d8b4729aa",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_144_jpg.rf.6e8380245341a35e943e9fa14ebb2f6a.jpg",
+        "group_id": "g_804693789a796c52",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_147_jpg.rf.8fb9792ee2d359f249acbf3b4a1ae369.jpg",
+        "group_id": "g_9a15524628d00288",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_14_jpg.rf.6c7a8816238089291e07c0660d029c4c.jpg",
+        "group_id": "g_275208f8e23db3e5",
+        "source_label": "IGA2",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA2/levle1_159_jpg.rf.6d2327336951bb6df3c973d2380000c8.jpg",
+        "group_id": "g_dad19e691800c445",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_229_jpg.rf.14a049c0695c08ecc95786e16a348b36.jpg",
+        "group_id": "g_a6043de6b6f851f5",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_260_jpg.rf.f54691d6d045bd92c8109108c3daea7e.jpg",
+        "group_id": "g_9ff74fc5648213a0",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_264_jpg.rf.ac3b633b3c15879e32d4a06059e17d82.jpg",
+        "group_id": "g_97767ad34b06ee1d",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_26_jpg.rf.f12ed7cd8499a223d0bcf01c5271a89f.jpg",
+        "group_id": "g_7d223dd8aae03c28",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_275_jpg.rf.378a0a76e1d4aa7b73e78e92b5bb1a1c.jpg",
+        "group_id": "g_af410979c77025ca",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_290_jpg.rf.00af95ce53c4a60550f668a2e8a771e3.jpg",
+        "group_id": "g_3242aad3a933fe72",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_309_jpg.rf.8d522855b75b4f29c80c9d6ed4226ceb.jpg",
+        "group_id": "g_dfbf2a05532d9f73",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_342_jpg.rf.4582c2b7b7f118cf20d37f0dfc97457e.jpg",
+        "group_id": "g_7ec06a8e3495d487",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_368_jpg.rf.0e138220c8b3175a360d11b7de67b332.jpg",
+        "group_id": "g_88196a79692edfac",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_369_jpg.rf.dba923365c5952eed112da84641e3902.jpg",
+        "group_id": "g_997c8f6f9a89cf74",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_379_jpg.rf.e3549faa2a5b7da2319de0530e9887fc.jpg",
+        "group_id": "g_cdfd4bf32677b3dd",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_383_jpg.rf.0478b4a8206f59e3197260764da6e736.jpg",
+        "group_id": "g_900eca2e6386636a",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_388_jpg.rf.73191740e832a9001fd00f1073b9b1b3.jpg",
+        "group_id": "g_358475b1223b8e6c",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_39_jpg.rf.d8021c09d3406b9694c58e8dc6256744.jpg",
+        "group_id": "g_4381e1569271b4cb",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_421_jpg.rf.1871fdd923470c21ba3e4b23c3f89aac.jpg",
+        "group_id": "g_ff22d66b2acdd316",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_439_jpg.rf.70116275b9c146c14865c9469f53d2e2.jpg",
+        "group_id": "g_2c2c7c7ac52c6009",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_446_jpg.rf.68f8e08fb8a480dba78e720b158ec466.jpg",
+        "group_id": "g_7b615783ca462c52",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_452_jpg.rf.4ab0e72bd4146ab6e24cb1cc86c09129.jpg",
+        "group_id": "g_9b667678be6ad93a",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_481_jpg.rf.bb932ea069a4d4d493a97f8ad05e5130.jpg",
+        "group_id": "g_898074a0cbe05964",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_49_jpg.rf.ba9ac072eb3c2eefe1124e30af6f7233.jpg",
+        "group_id": "g_0cae5cc58620ac7d",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_522_jpg.rf.06d11505d99d14852bbc5a015c9b8a85.jpg",
+        "group_id": "g_e0fbdedc58afb827",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_53_jpg.rf.b641937c4c5603305259dc6f47ff266e.jpg",
+        "group_id": "g_168296d3c4d10288",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_542_jpg.rf.2ed05514aec66fe6e66415379b11805c.jpg",
+        "group_id": "g_fa6d7773d661204c",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_550_jpg.rf.8e827bac8eb785262c1d1db586f0e51a.jpg",
+        "group_id": "g_4415eb48e2d8f4af",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_558_jpg.rf.7f85a6931c1ef2f8566a61c9bea43963.jpg",
+        "group_id": "g_bbf2bd24b7f3143b",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_616_jpg.rf.2bfd0aab1e54d1dd22ef4aae64662564.jpg",
+        "group_id": "g_d8128dd4678bd975",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_61_jpg.rf.2270f3869b21cea543a97c3085c9a5a4.jpg",
+        "group_id": "g_25e87fffcbafd31c",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_638-copy-_jpg.rf.563cceb3662b363999819750fede0b95.jpg",
+        "group_id": "g_ec1e1ae506515eaa",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_82_jpg.rf.f6485f762764b8fddd7385205f6d5fe9.jpg",
+        "group_id": "g_17c7738622eba233",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_83_jpg.rf.eb88bd3d771049ce7ae41c95ed12a142.jpg",
+        "group_id": "g_d70bbd80eb79854e",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_95_jpg.rf.b688c7995f1b42c759692f04acb1b72b.jpg",
+        "group_id": "g_55cd360170471568",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/acne_lvl2_11_png.rf.031e283e7649d2f4fbe8d27f8f8a7c5b.jpg",
+        "group_id": "g_5adc29b2f9af6cde",
+        "source_label": "IGA3",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA3/acne_lvl2_19_png.rf.e2352a6d8a41395d52085f3a271d8509.jpg",
+        "group_id": "g_fb4e8b8109eae3a9",
+        "source_label": "IGA3",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA3/acne_lvl2_25_png.rf.2d2f8a45eff84dade4f1c1b79b6132c8.jpg",
+        "group_id": "g_cdb42293d5a01cec",
+        "source_label": "IGA3",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA3/acne_lvl2_8_png.rf.6333ffbaba9d4499d959403c42b067ad.jpg",
+        "group_id": "g_b6705b4e05c74a32",
+        "source_label": "IGA3",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA3/acne_lvl2_9_png.rf.b1e1d1800a852cd1746a12c2afef50b1.jpg",
+        "group_id": "g_11385917dff8f9d1",
+        "source_label": "IGA3",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA3/levle2_144_jpg.rf.fe1bfdda0ba71037788b45cb4328cfee.jpg",
+        "group_id": "g_5b37188be9e167da",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/levle2_153_jpg.rf.93a28078694b38c0e0929f03b29ed21c.jpg",
+        "group_id": "g_edd6f212a1421fe2",
+        "source_label": "IGA3",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA3/levle2_40_jpg.rf.ca8ae308f3e7119ad9f0fbb1e277fa6d.jpg",
+        "group_id": "g_0c00c3d75442ea09",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/levle2_48_jpg.rf.cf7ba738db848cb17928a9747134be72.jpg",
+        "group_id": "g_3e2ace1154b71076",
+        "source_label": "IGA3",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA3/levle2_51_jpg.rf.8d469b1a6251467ceb33f3f9aa99bedf.jpg",
+        "group_id": "g_bef7ad2540bf2600",
+        "source_label": "IGA3",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA3/levle2_53_jpg.rf.c6a29ef751b7128af516faa357f13ce0.jpg",
+        "group_id": "g_1b4f1c3059864e0a",
+        "source_label": "IGA3",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA3/levle2_57_jpg.rf.36617a88eeeba18902f871f2f5013305.jpg",
+        "group_id": "g_8b3a762989df82b5",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/levle2_61_jpg.rf.9a49613500a4fbcf9e0483ec9b85fbcd.jpg",
+        "group_id": "g_a9566d12366ae3f9",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/levle2_69_jpg.rf.00c5bc8ccce90f717a147a96e8bc8499.jpg",
+        "group_id": "g_19eb04dab847aa4f",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_10_png.rf.0b89ca91fa8a9dd8d1c7158580945f3d.jpg",
+        "group_id": "g_0e869be7ea4fdb0b",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_14_png.rf.8512baea27044a049e9ad763d5e77317.jpg",
+        "group_id": "g_7a36112ca783d515",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_16_png.rf.c24f28dcfca37a05edc00265e7dc6a69.jpg",
+        "group_id": "g_7e3abe214b9bfcb2",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_19_png.rf.3b53851a4a95f764bb283cccb6019fdd.jpg",
+        "group_id": "g_3bcb5814475dee55",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_20_png.rf.a9f9c7b254c812685336d32772c43164.jpg",
+        "group_id": "g_cbd760cd28e5ebcf",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_22_png.rf.89f0813f39926de3d58ec03cc44a1891.jpg",
+        "group_id": "g_bc6758a5b48c902f",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_2_png.rf.a72be6faf62eb47226cac079d5276d09.jpg",
+        "group_id": "g_2971bda518e33efd",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/acne_lvl3_9_png.rf.77774ab4126be7930de2e4171476d5d9.jpg",
+        "group_id": "g_50d7b0bc84a1da2e",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/levle2_193_jpg.rf.d1845daabe7dd319a9d29bb1cbb77e5e.jpg",
+        "group_id": "g_a82c84631039d261",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/levle2_195_jpg.rf.611f06abda328c4ae478a05f9f11b8ea.jpg",
+        "group_id": "g_28d2a4dfcb4d4640",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/levle2_197_jpg.rf.4a3f31cef03a3fc06047c7758238667a.jpg",
+        "group_id": "g_309d0162647e6bb1",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA4/levle2_202_jpg.rf.402fe1f08c1506816bf92316fb71033c.jpg",
+        "group_id": "g_5d17b88a685c2c7b",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/levle2_206_jpg.rf.05b3e3334a4519320b24a79385a8054c.jpg",
+        "group_id": "g_acf6e3c8170928b3",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA4/levle2_210_jpg.rf.096283ad4b25fd10b81065926673f235.jpg",
+        "group_id": "g_24ab349ad94dc4a6",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA4/levle2_217_jpg.rf.2318b3e39ed88d60d968ca59bb8e3558.jpg",
+        "group_id": "g_385a18f626dd7125",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA4/levle2_228_jpg.rf.3c171daa7be1596262abe03675da4bb9.jpg",
+        "group_id": "g_d9f7ab7d887947ef",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA4/levle2_235_jpg.rf.76dbee7e4fe322fd41d92d646f5fd604.jpg",
+        "group_id": "g_23256afce1be9a1a",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA4/levle2_245_jpg.rf.784902e05006f85daff3444f93647482.jpg",
+        "group_id": "g_c4ae8d5777e099fa",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/levle2_249_jpg.rf.b3b7d17f4cd82ab12c3819edb6b0b4ad.jpg",
+        "group_id": "g_a934303b5f22bfa3",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "valid/IGA4/levle2_265_jpg.rf.e47285a5253409a1ece1af9a7986fa2a.jpg",
+        "group_id": "g_bac4c40442a776b5",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA4/levle2_268_jpg.rf.34dfd73b2304036e82c9b42a01b326b1.jpg",
+        "group_id": "g_de2b96fae07401c4",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA4/levle2_270_jpg.rf.0f43689e3c4850fa89a27240e162022f.jpg",
+        "group_id": "g_4267b0b8a78df37e",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA4/levle2_293_jpg.rf.fb6224a11c977f6b9436d8f7de6e0580.jpg",
+        "group_id": "g_398446a5ace43e0b",
+        "source_label": "IGA4",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA4/levle2_301_jpg.rf.f01185e9f9ab050b1cee13284b16b7a4.jpg",
+        "group_id": "g_9ce9b6af107fb71b",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA4/levle2_302_jpg.rf.afa3778d09170c6073f24d16579f2c07.jpg",
+        "group_id": "g_38668ad926f3888d",
+        "source_label": "IGA4",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA4/levle2_315_jpg.rf.11a7a61873f17bba4f3ef2807e195b59.jpg",
+        "group_id": "g_bda6dc31d50978f7",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA4/levle2_324_jpg.rf.8bf063a075f80cb6d3652c1ee39ca999.jpg",
+        "group_id": "g_85a3a166edb4e2bd",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      }
+    ],
+    "base_models": {
+      "svm": {
+        "accuracy": 0.55,
+        "macro_f1": 0.5408580780921206,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            5,
+            4,
+            4,
+            0
+          ],
+          [
+            0,
+            6,
+            30,
+            10,
+            4
+          ],
+          [
+            0,
+            2,
+            5,
+            6,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            13,
+            13
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 16.0
+          },
+          "1": {
+            "precision": 0.38461538461538464,
+            "recall": 0.38461538461538464,
+            "f1-score": 0.38461538461538464,
+            "support": 13.0
+          },
+          "2": {
+            "precision": 0.7317073170731707,
+            "recall": 0.6,
+            "f1-score": 0.6593406593406593,
+            "support": 50.0
+          },
+          "3": {
+            "precision": 0.17647058823529413,
+            "recall": 0.42857142857142855,
+            "f1-score": 0.25,
+            "support": 14.0
+          },
+          "4": {
+            "precision": 0.65,
+            "recall": 0.48148148148148145,
+            "f1-score": 0.5531914893617021,
+            "support": 27.0
+          },
+          "accuracy": 0.55,
+          "macro avg": {
+            "precision": 0.5885586579847699,
+            "recall": 0.5289336589336588,
+            "f1-score": 0.5408580780921206,
+            "support": 120.0
+          },
+          "weighted avg": {
+            "precision": 0.6467162840746055,
+            "recall": 0.55,
+            "f1-score": 0.5843124074507052,
+            "support": 120.0
+          }
+        }
+      },
+      "random_forest": {
+        "accuracy": 0.6166666666666667,
+        "macro_f1": 0.49636590038314177,
+        "confusion_matrix": [
+          [
+            13,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            44,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            9,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            10,
+            4,
+            13
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.8125,
+            "f1-score": 0.896551724137931,
+            "support": 16.0
+          },
+          "1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 13.0
+          },
+          "2": {
+            "precision": 0.5641025641025641,
+            "recall": 0.88,
+            "f1-score": 0.6875,
+            "support": 50.0
+          },
+          "3": {
+            "precision": 0.36363636363636365,
+            "recall": 0.2857142857142857,
+            "f1-score": 0.32,
+            "support": 14.0
+          },
+          "4": {
+            "precision": 0.7222222222222222,
+            "recall": 0.48148148148148145,
+            "f1-score": 0.5777777777777777,
+            "support": 27.0
+          },
+          "accuracy": 0.6166666666666667,
+          "macro avg": {
+            "precision": 0.52999222999223,
+            "recall": 0.4919391534391534,
+            "f1-score": 0.49636590038314177,
+            "support": 120.0
+          },
+          "weighted avg": {
+            "precision": 0.5733003108003109,
+            "recall": 0.6166666666666667,
+            "f1-score": 0.5733318965517241,
+            "support": 120.0
+          }
+        }
+      },
+      "lightgbm": {
+        "accuracy": 0.6166666666666667,
+        "macro_f1": 0.5654685646796376,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            4,
+            5,
+            4,
+            0
+          ],
+          [
+            0,
+            3,
+            39,
+            5,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            6,
+            3
+          ],
+          [
+            0,
+            2,
+            5,
+            7,
+            13
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 16.0
+          },
+          "1": {
+            "precision": 0.4,
+            "recall": 0.3076923076923077,
+            "f1-score": 0.34782608695652173,
+            "support": 13.0
+          },
+          "2": {
+            "precision": 0.6964285714285714,
+            "recall": 0.78,
+            "f1-score": 0.7358490566037735,
+            "support": 50.0
+          },
+          "3": {
+            "precision": 0.2727272727272727,
+            "recall": 0.42857142857142855,
+            "f1-score": 0.3333333333333333,
+            "support": 14.0
+          },
+          "4": {
+            "precision": 0.65,
+            "recall": 0.48148148148148145,
+            "f1-score": 0.5531914893617021,
+            "support": 27.0
+          },
+          "accuracy": 0.6166666666666667,
+          "macro avg": {
+            "precision": 0.6038311688311688,
+            "recall": 0.5495490435490435,
+            "f1-score": 0.5654685646796376,
+            "support": 120.0
+          },
+          "weighted avg": {
+            "precision": 0.64491341991342,
+            "recall": 0.6166666666666667,
+            "f1-score": 0.6219276212861816,
+            "support": 120.0
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.3770491803278688,
+    "macro_f1": 0.4461227177198139,
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        16,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        8,
+        2,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        5
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 7.0
+      },
+      "1": {
+        "precision": 0.2,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.32432432432432434,
+        "support": 7.0
+      },
+      "2": {
+        "precision": 0.3333333333333333,
+        "recall": 0.15,
+        "f1-score": 0.20689655172413793,
+        "support": 20.0
+      },
+      "3": {
+        "precision": 0.375,
+        "recall": 0.1875,
+        "f1-score": 0.25,
+        "support": 16.0
+      },
+      "4": {
+        "precision": 0.625,
+        "recall": 0.45454545454545453,
+        "f1-score": 0.5263157894736842,
+        "support": 11.0
+      },
+      "accuracy": 0.3770491803278688,
+      "macro avg": {
+        "precision": 0.5066666666666666,
+        "recall": 0.5012662337662337,
+        "f1-score": 0.4461227177198139,
+        "support": 61.0
+      },
+      "weighted avg": {
+        "precision": 0.4580601092896175,
+        "recall": 0.3770491803278688,
+        "f1-score": 0.3714625155820003,
+        "support": 61.0
+      }
+    },
+    "predictions": [
+      {
+        "file": "test/IGA0/normal_20_jpg.rf.d626c170ccd714c5ec99871548911675.jpg",
+        "group_id": "g_9622d207a4364055",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "test/IGA0/normal_31_jpg.rf.21dcb67bb4a764d30c2fac210e1c36cc.jpg",
+        "group_id": "g_e7f8f8b1779cfa17",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "test/IGA0/normal_32_jpg.rf.9d4fe3136815edb11600ee1304a4a6a2.jpg",
+        "group_id": "g_cb94180de0c3da25",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "test/IGA0/normal_54_jpg.rf.5f25fa0b8e5ad06e1be5c46dc0ea2d3b.jpg",
+        "group_id": "g_9164cf5f4ba34e6f",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "test/IGA0/normal_58_jpg.rf.fd6ca449b852cf7a480a8bc87de0cf31.jpg",
+        "group_id": "g_87954827ea82d87e",
+        "source_label": "IGA0",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "test/IGA0/normal_78_jpg.rf.13da9b195df22be44690864eb14e204c.jpg",
+        "group_id": "g_21b3aecdd5e2c156",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "test/IGA0/normal_92_jpg.rf.cc05f7d0713764e61388d535807e8e46.jpg",
+        "group_id": "g_2bff6a7dfa5076a4",
+        "source_label": "IGA0",
+        "prediction": "IGA0"
+      },
+      {
+        "file": "test/IGA1/levle0_126_jpg.rf.ff3cef6d65c7ce92ef91a5dcd5804284.jpg",
+        "group_id": "g_b3cdc93101af5f1a",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA1/levle0_26_jpg.rf.9f6f62627b98a4bc38bb8152d11819af.jpg",
+        "group_id": "g_04e40a12991020d8",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA1/levle0_286_jpg.rf.02de094f06acb45f83e8495f4917f736.jpg",
+        "group_id": "g_072fca9983f89bc3",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA1/levle0_32_jpg.rf.f93737d322bd6433ff784925787010d5.jpg",
+        "group_id": "g_f1a6fc9277d51ec1",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA1/levle0_356_jpg.rf.be06a409336a4808d1969b6d2d74efd0.jpg",
+        "group_id": "g_587bc200ef2292bb",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/acne_lvl1_28_png.rf.fccdfdc09df725acaac9fae2823a9b2b.jpg",
+        "group_id": "g_276416ca275f56e0",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "test/IGA2/acne_lvl1_31_png.rf.48a0b389d1b47893f5d220544e0a433a.jpg",
+        "group_id": "g_f025ac8e1a55a8ba",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_139_jpg.rf.e7aa37d6c05c6da2dd6efaf11ad4bf74.jpg",
+        "group_id": "g_0c184405f9138740",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_186_jpg.rf.217805e2b06eb3e3c25bc66485b58796.jpg",
+        "group_id": "g_d556ada9b65f311b",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_242_jpg.rf.918b30f9a12f74c9eab03fb5bbc6b351.jpg",
+        "group_id": "g_c1dc58dbf053930f",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_282_jpg.rf.d199d81584aabf3344c612fe526ee26e.jpg",
+        "group_id": "g_87b09b41f54dfb0b",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_30_jpg.rf.0620c2bc7080675d48c5259cc86b5b9c.jpg",
+        "group_id": "g_eaa4416ab068b51d",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_31_jpg.rf.14630814001f061062029f15e8289b00.jpg",
+        "group_id": "g_4a1c2599be8bb340",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_385_jpg.rf.7791b4c1b8a9c71e949488cbbec86701.jpg",
+        "group_id": "g_7605432641ede0f0",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_389_jpg.rf.03b638fd3447411dd731e62e72ca4315.jpg",
+        "group_id": "g_32786b38bdbbabd9",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_401_jpg.rf.bd104d6f0c72b0941feeb09cc0d3cd1c.jpg",
+        "group_id": "g_779f41575851e58c",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_454_jpg.rf.df6264470e62e770a227aa1ea1c602f5.jpg",
+        "group_id": "g_c57d15bc4885ce5e",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_517_jpg.rf.031185bbabc5bdbd1209980a30e12354.jpg",
+        "group_id": "g_84d5661f4aae965f",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA2/levle1_571_jpg.rf.44376b7be9074d8e6d73e2792c6b7ffa.jpg",
+        "group_id": "g_f828526c5d2e7b9a",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "test/IGA2/levle1_642_jpg.rf.0794523ff3a562e8357a7f22ddd156be.jpg",
+        "group_id": "g_4cbc5fbe4601d66f",
+        "source_label": "IGA2",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "test/IGA3/acne_lvl2_15_png.rf.fe4505e47e87437847f4d42271a47b20.jpg",
+        "group_id": "g_22e574516c30a67c",
+        "source_label": "IGA3",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA3/acne_lvl2_24_png.rf.2bf1d5c37635bb6c63da02c525f66a4c.jpg",
+        "group_id": "g_b18aba6155eab60b",
+        "source_label": "IGA3",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "test/IGA3/acne_lvl2_28_png.rf.757ced6fbe1e76f7eccdd6760f3dbcd6.jpg",
+        "group_id": "g_3fd81b4378aa03c1",
+        "source_label": "IGA3",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA3/acne_lvl2_29_png.rf.245a2b7b0ea97e3f1f2a58340795cdb9.jpg",
+        "group_id": "g_e018a7292b857e03",
+        "source_label": "IGA3",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "test/IGA3/acne_lvl2_4_png.rf.f0a20474cacc927d6e223e686e8401fc.jpg",
+        "group_id": "g_5362b1e8170a2210",
+        "source_label": "IGA3",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "test/IGA3/levle2_0_jpg.rf.5edf39fcdf62a4a49547b7ccd30a90f4.jpg",
+        "group_id": "g_8c3cb6b2edaf3ee3",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA3/levle2_115_jpg.rf.4efec6e1311e4ec679fb897f7dbbbc4b.jpg",
+        "group_id": "g_84074a219b3daf56",
+        "source_label": "IGA3",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "test/IGA3/levle2_120_jpg.rf.0457c217e2e025cdd4011817758a3a52.jpg",
+        "group_id": "g_a4d8565797832055",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA3/levle2_135_jpg.rf.436a793ab1a5f192da8eaa7cc5e92a7e.jpg",
+        "group_id": "g_4d723ad2d18662b4",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA3/levle2_169_jpg.rf.ccfc77a1f19a79fa627dd49599204374.jpg",
+        "group_id": "g_c39cb47ad656d324",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA3/levle2_23_jpg.rf.ee18fb48bb00dc3f9384962a00336a72.jpg",
+        "group_id": "g_d61f4609d72bc2e0",
+        "source_label": "IGA3",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA3/levle2_30_jpg.rf.3bf4326e97b6910ad2923c2b0eca1eb9.jpg",
+        "group_id": "g_10b5dbc3aaeb43d0",
+        "source_label": "IGA3",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "test/IGA3/levle2_65_jpg.rf.80c2946ccd7143dd51ff586749080e53.jpg",
+        "group_id": "g_90cfb0b95f20ca18",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "test/IGA4/acne_lvl3_29_png.rf.4fc45b49b38539f350e2fbf755f79789.jpg",
+        "group_id": "g_c007a3618ade3018",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA4/acne_lvl3_33_png.rf.82ccd0c3dc9a49c013015e753b522903.jpg",
+        "group_id": "g_11331e09737cafa7",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA4/acne_lvl3_34_png.rf.5925916dd5fc824409d3634407c1175f.jpg",
+        "group_id": "g_217c0dc9a73e2a0a",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA4/levle2_198_jpg.rf.654aa97d69821283909601cc755fbd5a.jpg",
+        "group_id": "g_086a56d5acd11397",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA4/levle2_218_jpg.rf.f148ea7f4ec0756629af1a99ad30b76e.jpg",
+        "group_id": "g_b3d57e89e774e0b0",
+        "source_label": "IGA4",
+        "prediction": "IGA4"
+      },
+      {
+        "file": "test/IGA4/levle2_230_jpg.rf.8646ff61e9556a37348a123654892c2f.jpg",
+        "group_id": "g_6b2027e47b52f848",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "test/IGA4/levle2_236_jpg.rf.785aabef5a4a0e49aa4f0faa6892f333.jpg",
+        "group_id": "g_ac65e2434fcdf801",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "test/IGA4/levle2_252_jpg.rf.6619c76f2a761009c5724b909766d007.jpg",
+        "group_id": "g_46f0d6e01d495017",
+        "source_label": "IGA4",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "test/IGA4/levle2_261_jpg.rf.2910e018ad7810037d6858f9002fb9d8.jpg",
+        "group_id": "g_a408100e6029f119",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "test/IGA4/levle2_276_jpg.rf.4caf5affba81edf119be5de228064f25.jpg",
+        "group_id": "g_ca24fcd416b5538f",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "test/IGA4/levle2_325_jpg.rf.afb665557d23b72a04abd84895c8cf89.jpg",
+        "group_id": "g_dad17c04bc03abfe",
+        "source_label": "IGA4",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA1/levle0_28_jpg.rf.3ab7fe4ba5a6add3a0208686a1e3c5fc.jpg",
+        "group_id": "g_ebffbdbd4cef093e",
+        "source_label": "IGA1",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA1/levle0_463_jpg.rf.7279f6b4f3eaa79cc1aa9dfbd0a2fc3e.jpg",
+        "group_id": "g_8e1b0380eb7c6c51",
+        "source_label": "IGA1",
+        "prediction": "IGA3"
+      },
+      {
+        "file": "valid/IGA2/levle1_166_jpg.rf.dafeb2350333dba2b1152c083cbe2a77.jpg",
+        "group_id": "g_7b3586a7b2acb34b",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_41_jpg.rf.e89bfe0ce68dc9e3de784a2ccb2b1f28.jpg",
+        "group_id": "g_70741809dd80fb17",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_48_jpg.rf.0391e9ac3f3fd021c9de7d1e053afe80.jpg",
+        "group_id": "g_f0cd2cca4181cdf6",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA2/levle1_84_jpg.rf.012789a0b1e71f640b914087d125f8d2.jpg",
+        "group_id": "g_ed91f4688893aa9c",
+        "source_label": "IGA2",
+        "prediction": "IGA2"
+      },
+      {
+        "file": "valid/IGA2/levle1_96_jpg.rf.3d527212a2c0f251fd439a102adaf275.jpg",
+        "group_id": "g_2c46d1d666c5a6d6",
+        "source_label": "IGA2",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/levle2_158_jpg.rf.d49ade643e7de9d5088cae8582a3c08e.jpg",
+        "group_id": "g_ca8c62c23404314b",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/levle2_60_jpg.rf.69daa6f1b684739fbc3bc9f99852b17a.jpg",
+        "group_id": "g_9fae784ccca03250",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      },
+      {
+        "file": "valid/IGA3/levle2_95_jpg.rf.d502832821dc31557695a3d352117423.jpg",
+        "group_id": "g_d5bdd05415400d9b",
+        "source_label": "IGA3",
+        "prediction": "IGA1"
+      }
+    ],
+    "base_models": {
+      "svm": {
+        "accuracy": 0.5573770491803278,
+        "macro_f1": 0.5739706141213746,
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            3,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            14,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            7,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            4,
+            5
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.9230769230769231,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 0.6666666666666666,
+            "recall": 0.2857142857142857,
+            "f1-score": 0.4,
+            "support": 7.0
+          },
+          "2": {
+            "precision": 0.5384615384615384,
+            "recall": 0.7,
+            "f1-score": 0.6086956521739131,
+            "support": 20.0
+          },
+          "3": {
+            "precision": 0.3888888888888889,
+            "recall": 0.4375,
+            "f1-score": 0.4117647058823529,
+            "support": 16.0
+          },
+          "4": {
+            "precision": 0.625,
+            "recall": 0.45454545454545453,
+            "f1-score": 0.5263157894736842,
+            "support": 11.0
+          },
+          "accuracy": 0.5573770491803278,
+          "macro avg": {
+            "precision": 0.6438034188034187,
+            "recall": 0.5469805194805194,
+            "f1-score": 0.5739706141213746,
+            "support": 61.0
+          },
+          "weighted avg": {
+            "precision": 0.5825101583298304,
+            "recall": 0.5573770491803278,
+            "f1-score": 0.5543141062843425,
+            "support": 61.0
+          }
+        }
+      },
+      "random_forest": {
+        "accuracy": 0.5409836065573771,
+        "macro_f1": 0.4676456876456877,
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            19,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            6
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.9230769230769231,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7.0
+          },
+          "2": {
+            "precision": 0.475,
+            "recall": 0.95,
+            "f1-score": 0.6333333333333333,
+            "support": 20.0
+          },
+          "3": {
+            "precision": 0.3333333333333333,
+            "recall": 0.125,
+            "f1-score": 0.18181818181818182,
+            "support": 16.0
+          },
+          "4": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5454545454545454,
+            "f1-score": 0.6,
+            "support": 11.0
+          },
+          "accuracy": 0.5409836065573771,
+          "macro avg": {
+            "precision": 0.495,
+            "recall": 0.49551948051948047,
+            "f1-score": 0.4676456876456877,
+            "support": 61.0
+          },
+          "weighted avg": {
+            "precision": 0.4781420765027322,
+            "recall": 0.5409836065573771,
+            "f1-score": 0.4694638694638695,
+            "support": 61.0
+          }
+        }
+      },
+      "lightgbm": {
+        "accuracy": 0.4918032786885246,
+        "macro_f1": 0.4729658255974045,
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            16,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            3,
+            3
+          ],
+          [
+            0,
+            2,
+            2,
+            2,
+            5
+          ]
+        ],
+        "per_class": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.7142857142857143,
+            "f1-score": 0.8333333333333334,
+            "support": 7.0
+          },
+          "1": {
+            "precision": 0.25,
+            "recall": 0.14285714285714285,
+            "f1-score": 0.18181818181818182,
+            "support": 7.0
+          },
+          "2": {
+            "precision": 0.47058823529411764,
+            "recall": 0.8,
+            "f1-score": 0.5925925925925926,
+            "support": 20.0
+          },
+          "3": {
+            "precision": 0.3,
+            "recall": 0.1875,
+            "f1-score": 0.23076923076923078,
+            "support": 16.0
+          },
+          "4": {
+            "precision": 0.625,
+            "recall": 0.45454545454545453,
+            "f1-score": 0.5263157894736842,
+            "support": 11.0
+          },
+          "accuracy": 0.4918032786885246,
+          "macro avg": {
+            "precision": 0.5291176470588235,
+            "recall": 0.4598376623376623,
+            "f1-score": 0.4729658255974045,
+            "support": 61.0
+          },
+          "weighted avg": {
+            "precision": 0.4891272902603665,
+            "recall": 0.4918032786885246,
+            "f1-score": 0.4662244890890275,
+            "support": 61.0
+          }
+        }
+      }
+    }
+  },
+  "classes": [
+    "IGA0",
+    "IGA1",
+    "IGA2",
+    "IGA3",
+    "IGA4"
+  ],
+  "capsule_losses": [
+    1.6140329837799072,
+    1.6032981841187728,
+    1.5711718327120732,
+    1.4954967812487954,
+    1.4452169663027714,
+    1.3865066358917637,
+    1.390118536196257,
+    1.3586822748184204,
+    1.3216435187741329,
+    1.3193653445494802,
+    1.3117145048944574,
+    1.2722923441937095,
+    1.2219025116217763,
+    1.2142340289919,
+    1.1898297416536432,
+    1.1487824712928973,
+    1.162433740339781,
+    1.116799981970536,
+    1.0849239669348065,
+    1.0827886305357282
+  ],
+  "representation_groups": 304,
+  "stacking_groups": 204,
+  "folds": 3,
+  "feature_dim": 1664,
+  "label_status": "unverified source-folder labels",
+  "architecture": "frozen two-scale Swin-T + trained routing capsule encoder; normalized concatenation; SVM/RF/LightGBM OOF logistic stacking"
+}

@@ -1,0 +1,40 @@
+{
+  "severity": {
+    "selected_run": "v1",
+    "selection_basis": "validation macro F1 only; ties retain v1",
+    "runs": {
+      "v1": {
+        "validation_macro_f1": 0.409150521609538,
+        "exploratory_test_macro_f1": 0.4461227177198139,
+        "exploratory_test_accuracy": 0.3770491803278688,
+        "normalized_capsule_training_head": false
+      },
+      "v2": {
+        "validation_macro_f1": 0.40909109730848864,
+        "exploratory_test_macro_f1": 0.42633662633662633,
+        "exploratory_test_accuracy": 0.36065573770491804,
+        "normalized_capsule_training_head": true
+      }
+    },
+    "test_status": "exploratory: test sets were previously examined"
+  },
+  "type": {
+    "selected_run": "v1",
+    "selection_basis": "validation macro F1 only; ties retain v1",
+    "runs": {
+      "v1": {
+        "validation_macro_f1": 0.6691086691086691,
+        "exploratory_test_macro_f1": 0.5731481481481482,
+        "exploratory_test_accuracy": 0.6666666666666666,
+        "normalized_capsule_training_head": false
+      },
+      "v2": {
+        "validation_macro_f1": 0.557997557997558,
+        "exploratory_test_macro_f1": 0.6805555555555555,
+        "exploratory_test_accuracy": 0.7333333333333333,
+        "normalized_capsule_training_head": true
+      }
+    },
+    "test_status": "exploratory: test sets were previously examined"
+  }
+}

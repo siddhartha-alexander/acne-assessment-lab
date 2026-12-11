@@ -1,0 +1,484 @@
+{
+  "test_mae": 8.252145506785466,
+  "test_images": 65,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.9229885935783386,
+      "validation_mae": 5.8540378009879985
+    },
+    {
+      "epoch": 2,
+      "loss": 2.908794630141485,
+      "validation_mae": 6.015965440771082
+    },
+    {
+      "epoch": 3,
+      "loss": 2.8757075638998124,
+      "validation_mae": 6.16161513197553
+    },
+    {
+      "epoch": 4,
+      "loss": 2.8427722397304716,
+      "validation_mae": 6.107166695070791
+    },
+    {
+      "epoch": 5,
+      "loss": 2.856859661283947,
+      "validation_mae": 6.223473206981198
+    },
+    {
+      "epoch": 6,
+      "loss": 2.88979819275084,
+      "validation_mae": 6.162709019996307
+    },
+    {
+      "epoch": 7,
+      "loss": 2.8788758175713673,
+      "validation_mae": 6.194008676560371
+    },
+    {
+      "epoch": 8,
+      "loss": 2.816647626104809,
+      "validation_mae": 6.151942770559709
+    },
+    {
+      "epoch": 9,
+      "loss": 2.8391788573492143,
+      "validation_mae": 6.092011853888795
+    },
+    {
+      "epoch": 10,
+      "loss": 2.810280430884588,
+      "validation_mae": 6.251003102941827
+    },
+    {
+      "epoch": 11,
+      "loss": 2.838226307006109,
+      "validation_mae": 6.188455588215
+    },
+    {
+      "epoch": 12,
+      "loss": 2.7666495584306263,
+      "validation_mae": 6.078409442534814
+    },
+    {
+      "epoch": 13,
+      "loss": 2.7553851377396357,
+      "validation_mae": 6.2635476065206
+    },
+    {
+      "epoch": 14,
+      "loss": 2.78362208320981,
+      "validation_mae": 7.273315430997492
+    },
+    {
+      "epoch": 15,
+      "loss": 2.8063750039963495,
+      "validation_mae": 6.05842390034225
+    },
+    {
+      "epoch": 16,
+      "loss": 2.7486205952508107,
+      "validation_mae": 6.344466155701941
+    },
+    {
+      "epoch": 17,
+      "loss": 2.795912441753206,
+      "validation_mae": 6.059766582080296
+    },
+    {
+      "epoch": 18,
+      "loss": 2.771562650090172,
+      "validation_mae": 6.320065423682496
+    },
+    {
+      "epoch": 19,
+      "loss": 2.7277681486947194,
+      "validation_mae": 6.285340196483737
+    },
+    {
+      "epoch": 20,
+      "loss": 2.754808320885613,
+      "validation_mae": 6.266653389721126
+    },
+    {
+      "epoch": 21,
+      "loss": 2.732620148431687,
+      "validation_mae": 6.262606252680768
+    },
+    {
+      "epoch": 22,
+      "loss": 2.7204675447373163,
+      "validation_mae": 6.183691969284644
+    },
+    {
+      "epoch": 23,
+      "loss": 2.6950079741932096,
+      "validation_mae": 6.78796632866283
+    },
+    {
+      "epoch": 24,
+      "loss": 2.6826379810060774,
+      "validation_mae": 6.286552147550897
+    },
+    {
+      "epoch": 25,
+      "loss": 2.732591504142398,
+      "validation_mae": 6.528993272519374
+    },
+    {
+      "epoch": 26,
+      "loss": 2.7409470138095675,
+      "validation_mae": 6.36395001411438
+    },
+    {
+      "epoch": 27,
+      "loss": 2.7164928175154186,
+      "validation_mae": 6.408778345191871
+    },
+    {
+      "epoch": 28,
+      "loss": 2.724705911818005,
+      "validation_mae": 6.17125604571877
+    },
+    {
+      "epoch": 29,
+      "loss": 2.6668114889235723,
+      "validation_mae": 6.3283119437458755
+    },
+    {
+      "epoch": 30,
+      "loss": 2.756468489056542,
+      "validation_mae": 6.199342342523428
+    }
+  ],
+  "predictions": [
+    {
+      "file": "levle0_106_jpg.rf.644f640d4bf88ddcd3b7554046c846bb.jpg",
+      "annotated_count": 1.0,
+      "estimated_count": 6.0475897789001465
+    },
+    {
+      "file": "levle0_120_jpg.rf.cebc88b4b371a3e24d399b3b0d10ad3e.jpg",
+      "annotated_count": 4.0,
+      "estimated_count": 6.371116638183594
+    },
+    {
+      "file": "levle0_157_jpg.rf.a47dbe21184a9bc38cece4e82b011d1d.jpg",
+      "annotated_count": 2.0,
+      "estimated_count": 6.498877048492432
+    },
+    {
+      "file": "levle0_181_jpg.rf.6e3d5220808a6d5327aa4731b3a800e8.jpg",
+      "annotated_count": 0.9999999403953552,
+      "estimated_count": 5.943373680114746
+    },
+    {
+      "file": "levle0_226_jpg.rf.ed7abd39a8107517b41fcea86799ae9e.jpg",
+      "annotated_count": 2.0,
+      "estimated_count": 6.34175968170166
+    },
+    {
+      "file": "levle0_28_jpg.rf.99bd0825bb3c9e5979891b8f5d4be97d.jpg",
+      "annotated_count": 1.0,
+      "estimated_count": 7.038031101226807
+    },
+    {
+      "file": "levle0_325_jpg.rf.d179e3d5b066913bb3b3edb5bc349c20.jpg",
+      "annotated_count": 1.999999761581421,
+      "estimated_count": 6.497563362121582
+    },
+    {
+      "file": "levle0_457_jpg.rf.8d253bc83b65077e6a648d862f332017.jpg",
+      "annotated_count": 1.0,
+      "estimated_count": 6.6819868087768555
+    },
+    {
+      "file": "levle0_459_jpg.rf.dd8018eee5175205831821f5a83f2c0e.jpg",
+      "annotated_count": 3.000000238418579,
+      "estimated_count": 6.007129192352295
+    },
+    {
+      "file": "levle0_463_jpg.rf.72eb3ddfe6a31deae7beb2ad2f3e5379.jpg",
+      "annotated_count": 2.0,
+      "estimated_count": 6.673436164855957
+    },
+    {
+      "file": "levle0_508_jpg.rf.9eb9259478843fe9cd58e27f4b4613eb.jpg",
+      "annotated_count": 1.9999998807907104,
+      "estimated_count": 6.23554801940918
+    },
+    {
+      "file": "levle0_517_jpg.rf.4327493736d3ac7cb550ff924d85fefd.jpg",
+      "annotated_count": 2.999999761581421,
+      "estimated_count": 5.934668064117432
+    },
+    {
+      "file": "levle0_534_jpg.rf.c31a78383d79d570e05849b1c1a2701d.jpg",
+      "annotated_count": 0.9999999403953552,
+      "estimated_count": 6.803249835968018
+    },
+    {
+      "file": "levle0_60_jpg.rf.7dff6b5f594522c92c8bf5a0c856c7e5.jpg",
+      "annotated_count": 1.0,
+      "estimated_count": 6.355618953704834
+    },
+    {
+      "file": "levle1_118_jpg.rf.db2546a333379a46ec95e318c113ba6e.jpg",
+      "annotated_count": 12.0,
+      "estimated_count": 6.934826374053955
+    },
+    {
+      "file": "levle1_126_jpg.rf.64202847bae34d97714a3adea40d57a1.jpg",
+      "annotated_count": 7.0,
+      "estimated_count": 6.58599853515625
+    },
+    {
+      "file": "levle1_166_jpg.rf.85069277225b47037e88c315783d628f.jpg",
+      "annotated_count": 7.0,
+      "estimated_count": 6.701567649841309
+    },
+    {
+      "file": "levle1_169_jpg.rf.b22770b116812b846b747a7883863426.jpg",
+      "annotated_count": 6.0,
+      "estimated_count": 5.775774002075195
+    },
+    {
+      "file": "levle1_16_jpg.rf.dd2ac5f0ec70c6f2d1d09051f9cd418b.jpg",
+      "annotated_count": 9.0,
+      "estimated_count": 6.300199031829834
+    },
+    {
+      "file": "levle1_178_jpg.rf.9108abd1885c014b92340cff64224a12.jpg",
+      "annotated_count": 6.999999523162842,
+      "estimated_count": 6.330503940582275
+    },
+    {
+      "file": "levle1_184_jpg.rf.1a451201ab6806dfdfc7a76ff68fe629.jpg",
+      "annotated_count": 11.0,
+      "estimated_count": 6.2223591804504395
+    },
+    {
+      "file": "levle1_186_jpg.rf.88aaedf463519fda964158c11ab49cc8.jpg",
+      "annotated_count": 13.0,
+      "estimated_count": 6.322545051574707
+    },
+    {
+      "file": "levle1_208_jpg.rf.e493d86898933623608e080c06049a9e.jpg",
+      "annotated_count": 6.0,
+      "estimated_count": 6.3795976638793945
+    },
+    {
+      "file": "levle1_237_jpg.rf.0d9076012892d46bf45b8eeae6bcc600.jpg",
+      "annotated_count": 6.999999523162842,
+      "estimated_count": 6.206246852874756
+    },
+    {
+      "file": "levle1_298_jpg.rf.f23a5614044a22944b984d36043ffbbc.jpg",
+      "annotated_count": 7.0,
+      "estimated_count": 6.2704949378967285
+    },
+    {
+      "file": "levle1_315_jpg.rf.21a922834882e78b3e9ed48195394463.jpg",
+      "annotated_count": 9.0,
+      "estimated_count": 6.811938762664795
+    },
+    {
+      "file": "levle1_41_jpg.rf.591ceede140c7fdba3b4e375882cd865.jpg",
+      "annotated_count": 11.0,
+      "estimated_count": 6.437699317932129
+    },
+    {
+      "file": "levle1_47_jpg.rf.c6003def4c29cf8eb28bc38c906a22f8.jpg",
+      "annotated_count": 10.0,
+      "estimated_count": 6.520431041717529
+    },
+    {
+      "file": "levle1_48_jpg.rf.73cca095d0420181b02a036d541d8bc1.jpg",
+      "annotated_count": 10.0,
+      "estimated_count": 6.5458784103393555
+    },
+    {
+      "file": "levle1_549_jpg.rf.d9a1e01f6a9abc95c97b94008e4053bc.jpg",
+      "annotated_count": 8.0,
+      "estimated_count": 6.145696640014648
+    },
+    {
+      "file": "levle1_552_jpg.rf.570318b7b18234536edb0257a7f61f4e.jpg",
+      "annotated_count": 6.0,
+      "estimated_count": 6.4858174324035645
+    },
+    {
+      "file": "levle1_626_jpg.rf.0409406045e7487b44119e777a40b327.jpg",
+      "annotated_count": 13.999999046325684,
+      "estimated_count": 6.566926002502441
+    },
+    {
+      "file": "levle1_84_jpg.rf.120b35b2d720450e976e02f255d9159d.jpg",
+      "annotated_count": 13.0,
+      "estimated_count": 6.699979782104492
+    },
+    {
+      "file": "levle1_91_jpg.rf.384e05ad1d22693692e33ad6afd1686f.jpg",
+      "annotated_count": 5.999999523162842,
+      "estimated_count": 6.4194488525390625
+    },
+    {
+      "file": "levle1_96_jpg.rf.f5676ca8e89f148849195ec2a0a67201.jpg",
+      "annotated_count": 6.000000476837158,
+      "estimated_count": 6.704082489013672
+    },
+    {
+      "file": "levle2_100_jpg.rf.737d83f9bfec96aa47feaf604b269f76.jpg",
+      "annotated_count": 21.0,
+      "estimated_count": 6.971607208251953
+    },
+    {
+      "file": "levle2_111_jpg.rf.079a324ebba7ca59696e276b43734e2a.jpg",
+      "annotated_count": 29.0,
+      "estimated_count": 6.653151988983154
+    },
+    {
+      "file": "levle2_131_jpg.rf.56ffdd75af9b4917654043ef9ac70576.jpg",
+      "annotated_count": 23.0,
+      "estimated_count": 6.376235485076904
+    },
+    {
+      "file": "levle2_158_jpg.rf.648bac5b783d60e9e5e3c46583737175.jpg",
+      "annotated_count": 29.0,
+      "estimated_count": 6.168314456939697
+    },
+    {
+      "file": "levle2_181_jpg.rf.d48c96af4d56ad2aea1d4ce321a6dc6a.jpg",
+      "annotated_count": 21.0,
+      "estimated_count": 5.846301078796387
+    },
+    {
+      "file": "levle2_60_jpg.rf.e16225fa84a57f5ffa700632f4a27de5.jpg",
+      "annotated_count": 20.999998092651367,
+      "estimated_count": 6.805299282073975
+    },
+    {
+      "file": "levle2_65_jpg.rf.39ff025c0f5f8882ca968587cef82c2d.jpg",
+      "annotated_count": 22.0,
+      "estimated_count": 6.624238967895508
+    },
+    {
+      "file": "levle2_66_jpg.rf.923b297049972a94350870d69eca3cf3.jpg",
+      "annotated_count": 21.0,
+      "estimated_count": 6.0843119621276855
+    },
+    {
+      "file": "levle2_95_jpg.rf.602db45328ec2dd5b22e623479f67fe8.jpg",
+      "annotated_count": 21.000001907348633,
+      "estimated_count": 6.271492004394531
+    },
+    {
+      "file": "levle3_115_jpg.rf.23275c2805cb9b4cca194f0128aca549.jpg",
+      "annotated_count": 65.0,
+      "estimated_count": 6.657423973083496
+    },
+    {
+      "file": "levle3_116_jpg.rf.83a7ca1beebecc1e3e82edc9d90ce52a.jpg",
+      "annotated_count": 63.0,
+      "estimated_count": 6.697758674621582
+    },
+    {
+      "file": "levle3_94_jpg.rf.821513b279e5ca0c44478977daa88fa7.jpg",
+      "annotated_count": 57.999996185302734,
+      "estimated_count": 6.773599624633789
+    },
+    {
+      "file": "levle0_26_jpg.rf.61ee718aabde9ef0ac8c80a7db7eb5e7.jpg",
+      "annotated_count": 1.0,
+      "estimated_count": 6.366877555847168
+    },
+    {
+      "file": "levle0_286_jpg.rf.70befe6e571c8dbb19f451f4e5489bce.jpg",
+      "annotated_count": 1.999999761581421,
+      "estimated_count": 6.784267425537109
+    },
+    {
+      "file": "levle0_32_jpg.rf.a6b21b25d9048970b9de7d679b6b0aeb.jpg",
+      "annotated_count": 2.0,
+      "estimated_count": 6.171520233154297
+    },
+    {
+      "file": "levle0_356_jpg.rf.fad735a5ecd5f66e32dfd29f9dc0db52.jpg",
+      "annotated_count": 1.0,
+      "estimated_count": 6.158749580383301
+    },
+    {
+      "file": "levle1_139_jpg.rf.96911069f492ff344e0ceb281317fcd7.jpg",
+      "annotated_count": 9.000000953674316,
+      "estimated_count": 6.776869297027588
+    },
+    {
+      "file": "levle1_242_jpg.rf.d893d35e9f991d6986a965f75322e059.jpg",
+      "annotated_count": 7.0,
+      "estimated_count": 6.092243194580078
+    },
+    {
+      "file": "levle1_282_jpg.rf.28854926a08d475fa3c63e840025e79d.jpg",
+      "annotated_count": 6.0,
+      "estimated_count": 6.926762580871582
+    },
+    {
+      "file": "levle1_385_jpg.rf.01fac25395f616a3a0528effe1f0277f.jpg",
+      "annotated_count": 8.0,
+      "estimated_count": 6.601430416107178
+    },
+    {
+      "file": "levle1_401_jpg.rf.107be5a265c567a3c7f0aac2d063cac1.jpg",
+      "annotated_count": 8.0,
+      "estimated_count": 6.245283126831055
+    },
+    {
+      "file": "levle1_454_jpg.rf.f044eb4ba1f083dc0d6bf320b27b2bcb.jpg",
+      "annotated_count": 6.0,
+      "estimated_count": 6.402260780334473
+    },
+    {
+      "file": "levle1_517_jpg.rf.0c568f849ecbc23733618921e1406fd3.jpg",
+      "annotated_count": 9.0,
+      "estimated_count": 6.624248027801514
+    },
+    {
+      "file": "levle1_571_jpg.rf.891850ad479608d2b3ea874baee655d8.jpg",
+      "annotated_count": 12.999999046325684,
+      "estimated_count": 7.259734153747559
+    },
+    {
+      "file": "levle2_115_jpg.rf.b8ced2d07cdbfd85e0fb711085dfd92e.jpg",
+      "annotated_count": 18.0,
+      "estimated_count": 6.273712158203125
+    },
+    {
+      "file": "levle2_120_jpg.rf.f4388b781fd4f4038734f04de38e5b80.jpg",
+      "annotated_count": 21.0,
+      "estimated_count": 6.395347595214844
+    },
+    {
+      "file": "levle2_169_jpg.rf.166f1055fd83eb86e44bb096439c0dc7.jpg",
+      "annotated_count": 25.0,
+      "estimated_count": 6.529609680175781
+    },
+    {
+      "file": "levle0_126_jpg.rf.bae26228894f805fa8c812cbeef7cb52.jpg",
+      "annotated_count": 3.0,
+      "estimated_count": 5.872004985809326
+    },
+    {
+      "file": "levle1_389_jpg.rf.87f53cf072cba062cc7de7d2b8ed4f0a.jpg",
+      "annotated_count": 10.0,
+      "estimated_count": 6.323400497436523
+    },
+    {
+      "file": "levle2_135_jpg.rf.96428d13cbda46f2a2679bf1fbb16ba9.jpg",
+      "annotated_count": 23.0,
+      "estimated_count": 6.281196594238281
+    }
+  ],
+  "scope": "generic annotated spot density; lesion subtypes and clinical validity unverified"
+}
