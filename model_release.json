@@ -1,0 +1,29 @@
+{
+  "id": "hybrid-r4",
+  "fingerprint": "5ce6c4e98cfa06ca",
+  "model_hashes": {
+    "severity_capsule.pth": "33e71713628203cc3a965dce5f21b58ac04d467510ed5133b7d8995882afc671",
+    "severity_hybrid.joblib": "803b7427cb9103629b44baffebdb611e9a4733bc528c5667a7b68babd0cb2138",
+    "type_capsule.pth": "f5fb2f27d192c39a17dc396ca466dfe7bc929219727fc28e92d2a44998962a19",
+    "type_hybrid.joblib": "73beddabb707757fcab1a54f5a60e0be42a5d990e51f40d466cc1ca46a9ba14e"
+  },
+  "tasks": {
+    "severity": {
+      "test_images": 61,
+      "test_accuracy": 0.5245901639344263,
+      "test_macro_f1": 0.4121212121212121,
+      "validation_accuracy": 0.6083333333333333,
+      "validation_macro_f1": 0.4284195004245051
+    },
+    "type": {
+      "test_images": 15,
+      "test_accuracy": 0.8666666666666667,
+      "test_macro_f1": 0.8472222222222222,
+      "validation_accuracy": 0.7692307692307693,
+      "validation_macro_f1": 0.7730769230769231
+    }
+  },
+  "selection": "Accuracy-focused validation selection with validation macro F1 at least the original baseline; tie-break by validation macro F1. Test sets reused and exploratory.",
+  "tradeoff": "Severity test accuracy improved from 37.7% to 52.5%, while macro F1 decreased from 0.446 to 0.412. Type test accuracy improved from 66.7% to 86.7%, macro F1 from 0.573 to 0.847.",
+  "clinical_validation": false
+}

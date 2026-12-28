@@ -6,14 +6,19 @@ sys.path.insert(0,str(ROOT/'src'))
 local=ROOT.parents[1]/'work/ml_vendor'
 if local.exists():sys.path.insert(0,str(local))
 import streamlit as st
+from release_info import load_release
+release=load_release(ROOT)
 from PIL import Image,ImageOps,UnidentifiedImageError
 st.set_page_config(page_title='Acne Assessment Lab',page_icon='🔬',layout='wide')
 st.markdown('''<style>.stApp{background:#f4f6f8}h1,h2,h3{color:#203c58}div.stButton>button[kind="primary"]{background:#285b87;border-color:#285b87}.block-container{max-width:1150px;padding-top:2rem}footer{visibility:hidden}</style>''',unsafe_allow_html=True)
 st.title('Acne Assessment Lab')
 st.caption('ECE · Final-year engineering project | Hybrid image analysis')
+st.sidebar.caption('Model release: '+release['id']+' | '+release['fingerprint'])
+if st.session_state.get('active_release')!=release['fingerprint']:
+ st.session_state.pop('analysis_result',None);st.session_state['active_release']=release['fingerprint']
 page=st.sidebar.radio('Project workspace',['Image analysis','Method & pipeline','Experiments','Dataset notes'])
 @st.cache_resource
-def engine():
+def engine(release_key):
  from fetch_pretrained import fetch_weights
  fetch_weights(['swin_t.pth','bisenet_face.onnx','face_landmarker.task'])
  from pipeline import Pipeline
@@ -43,14 +48,14 @@ if page=='Image analysis':
    else:
     try:
      with st.spinner('Running the hybrid pipeline. The first request also loads the models.'):
-      st.session_state['analysis_result']=engine().analyze(im,enhance,explain)
+      st.session_state['analysis_result']=engine(release['fingerprint']).analyze(im,enhance,explain)
     finally:lock.release()
   except UnidentifiedImageError:st.error('This file is not a readable image. Upload a valid JPG or PNG photograph.')
   except Exception as exc:st.error('Analysis failed: '+str(exc))
  if 'analysis_result' in st.session_state:
   r=st.session_state['analysis_result'];a,b,c=st.columns(3)
   a.metric('Source severity class',r['severity_source_class']['label']);b.metric('Source acne-type class',r['acne_type_source_class']['label'].replace('acne-',''));c.metric('Estimated annotated spots',r['estimated_annotated_spot_count'])
-  st.caption('Whole-image source classes and an experimental density estimate; not individual lesion types or clinical severity.')
+  st.caption('Release '+r.get('model_release','legacy')+' | '+r.get('checkpoint_fingerprint','')+' | Whole-image source classes and experimental spot density; not a clinical grade.')
   for message in r['messages']:st.warning(message)
   names={'original':'Original','skin_mask':'Facial skin','landmarks':'Landmarks','density':'Spot density','attribution':'Attribution','enhancement_comparison':'Enhancement comparison'}
   tabs=st.tabs([names[k] for k in r['images']])
@@ -73,10 +78,13 @@ elif page=='Method & pipeline':
  st.info('Clinical scoring and four individual lesion classes remain unsupported by the supplied annotations. No scores or labels are fabricated.')
 elif page=='Experiments':
  st.subheader('Recorded experiments')
- st.caption('Exploratory test results: these test sets were previously examined. Deployed v1 models were selected using validation macro F1; both experiment runs are retained in the project files.')
+ st.caption('Accuracy-focused hybrid r4. Source-label classification; test sets have been reused and remain exploratory.')
+ comparison=ROOT/'results/release_comparison.json'
+ if comparison.exists():st.dataframe(json.loads(comparison.read_text()),hide_index=True)
+ st.caption('Exploratory test results: these test sets were previously examined. Model settings were selected on training folds and validation. The final criterion prioritizes validation accuracy with a macro-F1 floor; all earlier runs are retained.')
  for task in ['severity','type']:
   m=json.loads((ROOT/'results'/f'{task}_hybrid_metrics.json').read_text());st.markdown('### '+task.capitalize());a,b,c=st.columns(3);a.metric('Test accuracy',f"{m['test']['accuracy']:.1%}");b.metric('Macro F1',f"{m['test']['macro_f1']:.3f}");c.metric('Test images',len(m['test']['predictions']));st.dataframe([{**{'source_label':name},**dict(zip(m['classes'],values))} for name,values in zip(m['classes'],m['test']['confusion_matrix'])],hide_index=True)
- st.warning('The hybrid did not improve the earlier baseline in these runs. The type capsule loss was nearly constant. Small evaluation sets and unverified clinical label provenance limit conclusions.')
+ st.warning('Accuracy rose to 32/61 severity images and 13/15 type images. Severity macro F1 fell from 0.446 to 0.412, so the accuracy gain is uneven across classes. Small, reused test sets and unverified clinical labels limit conclusions.')
 else:
  st.subheader('Dataset notes')
  st.write('Supplied exports: 1,197 detection images, 754 acne-type files and 6,451 severity files. Classification files include augmentation variants.')
