@@ -6,6 +6,7 @@ from PIL import Image,ImageOps
 from hybrid_models import CapsuleEncoder,MultiScaleSwin
 from face_analysis import FaceAnalysis
 from density_model import DensityNet
+from release_info import load_release
 ROOT=Path(__file__).resolve().parents[1]
 def tensor(im,size):
  from torchvision.transforms import functional as TF
@@ -15,7 +16,7 @@ def encode(im):
  b=io.BytesIO();im.save(b,format='PNG');return 'data:image/png;base64,'+base64.b64encode(b.getvalue()).decode()
 class Pipeline:
  def __init__(self):
-  torch.set_num_threads(2);self.lock=threading.Lock();self.swin=MultiScaleSwin(ROOT/'models/swin_t.pth').eval();self.heads={};self.caps={}
+  self.release=load_release(ROOT,verify=True);torch.set_num_threads(2);self.lock=threading.Lock();self.swin=MultiScaleSwin(ROOT/'models/swin_t.pth').eval();self.heads={};self.caps={}
   for task in ['severity','type']:
    head=joblib.load(ROOT/'models'/f'{task}_hybrid.joblib');self.heads[task]=head;cap=CapsuleEncoder(len(head['classes']));cap.load_state_dict(torch.load(ROOT/'models'/f'{task}_capsule.pth',weights_only=True));self.caps[task]=cap.eval()
   self.faces=FaceAnalysis(ROOT/'models');self.density=DensityNet();self.density.load_state_dict(torch.load(ROOT/'models/density.pth',weights_only=True));self.density.eval();self.enhancer=None
@@ -23,7 +24,7 @@ class Pipeline:
   with torch.inference_mode():return torch.cat([torch.nn.functional.normalize(self.swin(tensor(im,224)[None]),dim=1),torch.nn.functional.normalize(self.caps[task](tensor(im,96)[None],features=True),dim=1)],1).numpy()
  def classify(self,im,task):
   f=self.features(im,task);h=self.heads[task];base=np.concatenate([m.predict_proba(f) for m in h['base'].values()],axis=1);p=h['meta'].predict_proba(base)[0];idx=int(p.argmax())
-  return {'label':h['classes'][idx],'model_scores':{c:float(v) for c,v in zip(h['classes'],p)},'score_note':'Uncalibrated model scores, not clinical confidence'}
+  return {'model_version':h.get('model_version','hybrid-v1'),'label':h['classes'][idx],'model_scores':{c:float(v) for c,v in zip(h['classes'],p)},'score_note':'Uncalibrated model scores, not clinical confidence'}
  def analyze(self,im,enhance=False,attribution=False):
   started=time.time();im=ImageOps.exif_transpose(im).convert('RGB');im.thumbnail((1024,1024));original=im.copy();messages=[]
   gray=np.asarray(im.convert('L'),dtype=float);quality={'width':im.width,'height':im.height,'brightness':float(gray.mean()),'contrast_std':float(gray.std())}
@@ -45,7 +46,7 @@ class Pipeline:
   if points:
    centres={'forehead':points[10],'nose':points[1],'chin':points[152],'right_cheek':points[234],'left_cheek':points[454]};yy,xx=np.mgrid[:original.height,:original.width];names=list(centres);dist=np.stack([(xx-centres[n][0])**2+(yy-centres[n][1])**2 for n in names]);assignment=dist.argmin(0)
    regions={n:{'visible_skin_pixels':int(((assignment==i)&skin).sum())} for i,n in enumerate(names)}
-  result={'severity_source_class':severity,'acne_type_source_class':kind,'estimated_annotated_spot_count':round(count,1),'count_note':'Exploratory density estimate of generic annotated spots; not lesion-type counts','clinical_score':None,'clinical_category':None,'clinical_status':'Not inferable from supplied annotations; IGA source class is not verified GAGS','landmark_count':len(points),'regions':regions,'region_note':'Approximate nearest-landmark skin regions; no lesion-grade evidence','quality':quality,'messages':messages,'images':{'original':encode(original),'skin_mask':encode(parsed),'landmarks':encode(mesh),'density':encode(overlay)},'pipeline':['RGB preprocessing','ESRGAN comparison' if enhance else 'ESRGAN bypassed','MediaPipe landmarks','BiSeNet face parsing','two-scale Swin-T + trained Capsule Network','normalized feature fusion','SVM / Random Forest / LightGBM','OOF logistic stacking','clinical evidence availability check','density visualization'], 'clinical_validation':False}
+  result={'model_release':self.release['id'],'checkpoint_fingerprint':self.release['fingerprint'],'severity_source_class':severity,'acne_type_source_class':kind,'estimated_annotated_spot_count':round(count,1),'count_note':'Exploratory density estimate of generic annotated spots; not lesion-type counts','clinical_score':None,'clinical_category':None,'clinical_status':'Not inferable from supplied annotations; IGA source class is not verified GAGS','landmark_count':len(points),'regions':regions,'region_note':'Approximate nearest-landmark skin regions; no lesion-grade evidence','quality':quality,'messages':messages,'images':{'original':encode(original),'skin_mask':encode(parsed),'landmarks':encode(mesh),'density':encode(overlay)},'pipeline':['RGB preprocessing','ESRGAN comparison' if enhance else 'ESRGAN bypassed','MediaPipe landmarks','BiSeNet face parsing','two-scale Swin-T + trained Capsule Network','normalized feature fusion','SVM / Random Forest / LightGBM','OOF logistic stacking','clinical evidence availability check','density visualization'], 'clinical_validation':False}
   if enhance:result['images']['enhancement_comparison']=encode(im)
   if attribution:
    # Local occlusion attribution of the full hybrid stack, not deep-only Grad-CAM.

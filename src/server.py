@@ -20,7 +20,9 @@ def get_engine():
 def health():
  required=['swin_t.pth','severity_capsule.pth','type_capsule.pth','severity_hybrid.joblib','type_hybrid.joblib','density.pth','bisenet_face.onnx','face_landmarker.task']
  missing=[p for p in required if not (ROOT/'models'/p).exists()]
- return {'status':'ready' if not missing else 'models_pending','missing':missing,'clinical_validation':False}
+ from release_info import load_release
+ release=load_release(ROOT)
+ return {'model_release':release['id'],'fingerprint':release['fingerprint'],'status':'ready' if not missing else 'models_pending','missing':missing,'clinical_validation':False}
 @app.get('/')
 def home():return FileResponse(ROOT/'web/index.html')
 @app.get('/api/results')
