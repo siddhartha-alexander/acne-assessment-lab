@@ -1,0 +1,10 @@
+{
+  "severity": {
+    "validation_and_test_metrics_match": true,
+    "confusion_matrices_match": true
+  },
+  "type": {
+    "validation_and_test_metrics_match": true,
+    "confusion_matrices_match": true
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "severity": {
+    "selected": "v2_meta_natural",
+    "validation": {
+      "accuracy": 0.6083333333333333,
+      "macro_f1": 0.4284195004245051,
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          47,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          13,
+          0,
+          14
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 16.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 13.0
+        },
+        "2": {
+          "precision": 0.5280898876404494,
+          "recall": 0.94,
+          "f1-score": 0.6762589928057554,
+          "support": 50.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 14.0
+        },
+        "4": {
+          "precision": 0.7368421052631579,
+          "recall": 0.5185185185185185,
+          "f1-score": 0.6086956521739131,
+          "support": 27.0
+        },
+        "accuracy": 0.6083333333333333,
+        "macro avg": {
+          "precision": 0.4529863985807214,
+          "recall": 0.4417037037037037,
+          "f1-score": 0.4284195004245051,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.5191602602010644,
+          "recall": 0.6083333333333333,
+          "f1-score": 0.5330168163605761,
+          "support": 120.0
+        }
+      }
+    },
+    "selection_rule": "Highest validation accuracy among the four existing stacks with validation macro F1 at least the original v1 baseline; tie-break by macro F1. Selected before evaluating this release on test. User requested accuracy-focused refinement. Validation and test have been reused; all final test numbers are exploratory.",
+    "base_selection": {
+      "svm": {
+        "selected": "normalized_linear_C10",
+        "trials": [
+          {
+            "configuration": "standard_rbf_C0.1",
+            "training_oof_macro_f1": 0.13396029258098224
+          },
+          {
+            "configuration": "standard_rbf_C1",
+            "training_oof_macro_f1": 0.4321817233743338
+          },
+          {
+            "configuration": "standard_rbf_C10",
+            "training_oof_macro_f1": 0.45564108492602484
+          },
+          {
+            "configuration": "standard_rbf_C100",
+            "training_oof_macro_f1": 0.45564108492602484
+          },
+          {
+            "configuration": "normalized_rbf_C0.1",
+            "training_oof_macro_f1": 0.30535118050105003
+          },
+          {
+            "configuration": "normalized_rbf_C1",
+            "training_oof_macro_f1": 0.4111472158197878
+          },
+          {
+            "configuration": "normalized_rbf_C10",
+            "training_oof_macro_f1": 0.4412768274515847
+          },
+          {
+            "configuration": "normalized_rbf_C100",
+            "training_oof_macro_f1": 0.4412768274515847
+          },
+          {
+            "configuration": "normalized_linear_C1",
+            "training_oof_macro_f1": 0.43792446201141855
+          },
+          {
+            "configuration": "normalized_linear_C10",
+            "training_oof_macro_f1": 0.46841971005611194
+          }
+        ]
+      },
+      "random_forest": {
+        "selected": "leaf4",
+        "trials": [
+          {
+            "configuration": "leaf1",
+            "training_oof_macro_f1": 0.45549429128376495
+          },
+          {
+            "configuration": "leaf2",
+            "training_oof_macro_f1": 0.41994301994301997
+          },
+          {
+            "configuration": "leaf4",
+            "training_oof_macro_f1": 0.48862772268836335
+          }
+        ]
+      },
+      "lightgbm": {
+        "selected": "leaves15",
+        "trials": [
+          {
+            "configuration": "leaves7",
+            "training_oof_macro_f1": 0.470085906530936
+          },
+          {
+            "configuration": "leaves15",
+            "training_oof_macro_f1": 0.4779395959073024
+          },
+          {
+            "configuration": "leaves31",
+            "training_oof_macro_f1": 0.4779395959073024
+          }
+        ]
+      }
+    }
+  },
+  "type": {
+    "selected": "v1_meta_balanced",
+    "validation": {
+      "accuracy": 0.7692307692307693,
+      "macro_f1": 0.7730769230769231,
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "per_class": {
+        "0": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.7692307692307693,
+          "support": 7.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "2": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 3.0
+        },
+        "accuracy": 0.7692307692307693,
+        "macro avg": {
+          "precision": 0.8111111111111112,
+          "recall": 0.7936507936507936,
+          "f1-score": 0.7730769230769231,
+          "support": 13.0
+        },
+        "weighted avg": {
+          "precision": 0.8179487179487179,
+          "recall": 0.7692307692307693,
+          "f1-score": 0.7718934911242604,
+          "support": 13.0
+        }
+      }
+    },
+    "selection_rule": "Highest validation accuracy among the four existing stacks with validation macro F1 at least the original v1 baseline; tie-break by macro F1. Selected before evaluating this release on test. User requested accuracy-focused refinement. Validation and test have been reused; all final test numbers are exploratory.",
+    "base_selection": {
+      "svm": {
+        "selected": "normalized_linear_C10",
+        "trials": [
+          {
+            "configuration": "standard_rbf_C0.1",
+            "training_oof_macro_f1": 0.21568627450980393
+          },
+          {
+            "configuration": "standard_rbf_C1",
+            "training_oof_macro_f1": 0.4906675450153711
+          },
+          {
+            "configuration": "standard_rbf_C10",
+            "training_oof_macro_f1": 0.5686195286195286
+          },
+          {
+            "configuration": "standard_rbf_C100",
+            "training_oof_macro_f1": 0.5686195286195286
+          },
+          {
+            "configuration": "normalized_rbf_C0.1",
+            "training_oof_macro_f1": 0.21568627450980393
+          },
+          {
+            "configuration": "normalized_rbf_C1",
+            "training_oof_macro_f1": 0.47301540719002205
+          },
+          {
+            "configuration": "normalized_rbf_C10",
+            "training_oof_macro_f1": 0.5868760064412238
+          },
+          {
+            "configuration": "normalized_rbf_C100",
+            "training_oof_macro_f1": 0.5868760064412238
+          },
+          {
+            "configuration": "normalized_linear_C1",
+            "training_oof_macro_f1": 0.5205804818207919
+          },
+          {
+            "configuration": "normalized_linear_C10",
+            "training_oof_macro_f1": 0.6085380477609895
+          }
+        ]
+      },
+      "random_forest": {
+        "selected": "leaf2",
+        "trials": [
+          {
+            "configuration": "leaf1",
+            "training_oof_macro_f1": 0.42868227078753396
+          },
+          {
+            "configuration": "leaf2",
+            "training_oof_macro_f1": 0.471042471042471
+          },
+          {
+            "configuration": "leaf4",
+            "training_oof_macro_f1": 0.4593522142911966
+          }
+        ]
+      },
+      "lightgbm": {
+        "selected": "leaves7",
+        "trials": [
+          {
+            "configuration": "leaves7",
+            "training_oof_macro_f1": 0.5345604369149075
+          },
+          {
+            "configuration": "leaves15",
+            "training_oof_macro_f1": 0.5345604369149075
+          },
+          {
+            "configuration": "leaves31",
+            "training_oof_macro_f1": 0.5345604369149075
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "severity": {
+    "test_accuracy": 0.5245901639344263,
+    "test_macro_f1": 0.4121212121212121,
+    "test_images": 61,
+    "representation_stack_groups_disjoint": true,
+    "oof_fit_prediction_groups_disjoint": true,
+    "evaluation_groups_held_out": true,
+    "recorded_metrics_recomputed": true,
+    "capsule_convergence_note": "Training loss decreased; clinical validity not established"
+  },
+  "type": {
+    "test_accuracy": 0.8666666666666667,
+    "test_macro_f1": 0.8472222222222222,
+    "test_images": 15,
+    "representation_stack_groups_disjoint": true,
+    "oof_fit_prediction_groups_disjoint": true,
+    "evaluation_groups_held_out": true,
+    "recorded_metrics_recomputed": true,
+    "capsule_convergence_note": "Training loss nearly constant for type branch; feature contribution not established"
+  }
+}

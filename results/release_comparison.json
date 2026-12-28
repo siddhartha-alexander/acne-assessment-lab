@@ -1,0 +1,98 @@
+[
+  {
+    "Task": "severity",
+    "Model": "Original hybrid v1",
+    "Split": "Validation",
+    "Images": 120,
+    "Accuracy": 0.35,
+    "Macro F1": 0.409151
+  },
+  {
+    "Task": "severity",
+    "Model": "Original hybrid v1",
+    "Split": "Exploratory test",
+    "Images": 61,
+    "Accuracy": 0.377049,
+    "Macro F1": 0.446123
+  },
+  {
+    "Task": "severity",
+    "Model": "F1-focused refinement v3",
+    "Split": "Validation",
+    "Images": 120,
+    "Accuracy": 0.408333,
+    "Macro F1": 0.451344
+  },
+  {
+    "Task": "severity",
+    "Model": "F1-focused refinement v3",
+    "Split": "Exploratory test",
+    "Images": 61,
+    "Accuracy": 0.393443,
+    "Macro F1": 0.447567
+  },
+  {
+    "Task": "severity",
+    "Model": "Accuracy-focused hybrid r4",
+    "Split": "Validation",
+    "Images": 120,
+    "Accuracy": 0.608333,
+    "Macro F1": 0.42842
+  },
+  {
+    "Task": "severity",
+    "Model": "Accuracy-focused hybrid r4",
+    "Split": "Exploratory test",
+    "Images": 61,
+    "Accuracy": 0.52459,
+    "Macro F1": 0.412121
+  },
+  {
+    "Task": "type",
+    "Model": "Original hybrid v1",
+    "Split": "Validation",
+    "Images": 13,
+    "Accuracy": 0.692308,
+    "Macro F1": 0.669109
+  },
+  {
+    "Task": "type",
+    "Model": "Original hybrid v1",
+    "Split": "Exploratory test",
+    "Images": 15,
+    "Accuracy": 0.666667,
+    "Macro F1": 0.573148
+  },
+  {
+    "Task": "type",
+    "Model": "F1-focused refinement v3",
+    "Split": "Validation",
+    "Images": 13,
+    "Accuracy": 0.769231,
+    "Macro F1": 0.773077
+  },
+  {
+    "Task": "type",
+    "Model": "F1-focused refinement v3",
+    "Split": "Exploratory test",
+    "Images": 15,
+    "Accuracy": 0.866667,
+    "Macro F1": 0.847222
+  },
+  {
+    "Task": "type",
+    "Model": "Accuracy-focused hybrid r4",
+    "Split": "Validation",
+    "Images": 13,
+    "Accuracy": 0.769231,
+    "Macro F1": 0.773077
+  },
+  {
+    "Task": "type",
+    "Model": "Accuracy-focused hybrid r4",
+    "Split": "Exploratory test",
+    "Images": 15,
+    "Accuracy": 0.866667,
+    "Macro F1": 0.847222
+  }
+]
