@@ -1,0 +1,11 @@
+{
+  "bisenet_face.onnx": "e2be78c67f667d59d2ab4a21071b00954824c4c3b329dd92593afd319dd70a16",
+  "density.pth": "35a3f3a660f8d06b9fdc8468b04db95cd434caa2347266f7261ed0370864b2f8",
+  "face_landmarker.task": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+  "realesrgan_x4plus.pth": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1",
+  "severity_capsule.pth": "33e71713628203cc3a965dce5f21b58ac04d467510ed5133b7d8995882afc671",
+  "severity_hybrid.joblib": "803b7427cb9103629b44baffebdb611e9a4733bc528c5667a7b68babd0cb2138",
+  "swin_t.pth": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b",
+  "type_capsule.pth": "f5fb2f27d192c39a17dc396ca466dfe7bc929219727fc28e92d2a44998962a19",
+  "type_hybrid.joblib": "73beddabb707757fcab1a54f5a60e0be42a5d990e51f40d466cc1ca46a9ba14e"
+}
